@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-P2-CORE-AND-CURRICULUM",
+  "parent_experiment_ids": [],
+  "project_id": "SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "programme": "shared",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "git_revision": "0.1.0-local",
+  "source_modified": false,
+  "adapter_version": "0.1.0",
+  "protocol": "phase2_multitask_curriculum_and_conventional_baselines",
+  "hypothesis": "Test adaptive curriculum vs uniform/fixed schedules, multimodal vs unimodal fusion, Platonic Procrustes zero-shot transfer, and first trained recurrent intelligence core.",
+  "architecture_identity": "PROMETHEUS-CORE-BASELINE_GRU64_MultimodalWorkspace",
+  "dataset_identity": "Kai9987kai/supermix-dataproject",
+  "dataset_revision": "6372cd07d98afe70502529d942ac068e2be63c5b",
+  "training_config": {},
+  "random_seed": null,
+  "baseline_identity": null,
+  "hardware_info": {
+    "platform": "Windows-10-10.0.28120-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "device": "cpu"
+  },
+  "dependency_versions": {
+    "python": "3.11.1",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4"
+  },
+  "start_timestamp": "2026-12-07T13:30:52.052816+00:00",
+  "end_timestamp": "2026-12-07T13:30:52.052816+00:00",
+  "status": "completed",
+  "runtime_tier": "pilot",
+  "computational_budget": {
+    "device": "cpu"
+  },
+  "training_steps": 450,
+  "environment_interactions": 0,
+  "evaluation_metrics": {
+    "curriculum_uniform_val_acc": 0.5875833351165056,
+    "curriculum_fixed_val_acc": 0.588020833209157,
+    "curriculum_adaptive_val_acc": 0.589187498514851,
+    "curriculum_adaptive_test_acc": 0.68060417038699,
+    "paired_digits_multimodal_acc": 0.84,
+    "paired_digits_image_only_acc": 0.518,
+    "paired_digits_audio_only_acc": 0.512,
+    "platonic_zeroshot_unaligned_acc": 0.166,
+    "platonic_zeroshot_procrustes_acc": 0.682,
+    "trained_nav_micro_h40_clean_acc": 0.6484375,
+    "trained_nav_micro_h40_noisy5_ego_acc": 0.5234375,
+    "core_inference_latency_ms": 2.1631870000010167
+  },
+  "metric_definitions": {},
+  "sonapse_telemetry": null,
+  "supermix_telemetry": null,
+  "raw_artifact_refs": [],
+  "checkpoint_refs": [
+    "checkpoints/prometheus_core_baseline.pt",
+    "exports/prometheus_micro_h40.pico"
+  ],
+  "statistical_results": {},
+  "failure_classifications": [],
+  "known_limitations": [],
+  "evidence_quality": "controlled_experiment",
+  "integrity_hash": "a886898965f0a8bbf05e21959542a9662af9022e6fd76eb868944553a8b198a3"
+}

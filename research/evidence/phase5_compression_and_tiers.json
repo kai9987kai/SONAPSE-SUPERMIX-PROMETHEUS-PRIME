@@ -1,0 +1,216 @@
+{
+  "elapsed_seconds": 534.05,
+  "distillation_method_comparison": {
+    "behavioral_cloning": {
+      "bytes": 4140,
+      "val_clean_100": 0.38,
+      "test_clean_100": 0.4
+    },
+    "logit_kd": {
+      "bytes": 4140,
+      "val_clean_100": 0.42,
+      "test_clean_100": 0.5
+    },
+    "hidden_kd": {
+      "bytes": 4140,
+      "val_clean_100": 0.4,
+      "test_clean_100": 0.49
+    },
+    "dagger_trajectory_kd": {
+      "bytes": 4140,
+      "val_clean_100": 0.44,
+      "test_clean_100": 0.36
+    }
+  },
+  "adaptive_precision_allocation_micro96": {
+    "selected_dtypes": {
+      "w_ih": "i4",
+      "w_hh": "i8",
+      "b_ih": "f16",
+      "b_hh": "f16",
+      "head_w": "i4",
+      "head_b": "f16"
+    },
+    "base_uniform_mse": 1.6173442220315337,
+    "adaptive_mse": 1.604691100306809,
+    "promotions": [
+      {
+        "tensor": "w_hh",
+        "promoted_to": "i8",
+        "extra_bytes": 13824,
+        "new_calibration_loss": 1.604691100306809
+      }
+    ],
+    "size_accounting": {
+      "tensor_plus_scale_bytes": 38080,
+      "vocab_bytes": 0,
+      "container_metadata_and_sha_bytes": 192,
+      "alignment_padding_bytes": 0,
+      "total_package_bytes": 38272,
+      "target_budget_bytes": 48000
+    }
+  },
+  "low_rank_svd_probe": {
+    "matrix": "pico1_w_hh_768x256",
+    "rank": 48,
+    "factorized_params": 49152,
+    "original_params": 196608,
+    "relative_frobenius_error": 0.4472
+  },
+  "disk_backed_paging_benchmark": {
+    "total_disk_storage_bytes": 14809408,
+    "active_resident_ram_bytes": 8343700,
+    "resident_pinned_bytes": 5125268,
+    "cached_expert_names": [
+      "expert_10",
+      "expert_11"
+    ],
+    "max_cached_experts": 2,
+    "cache_hits": 51,
+    "cache_misses": 12,
+    "hit_rate": 0.8095238095238095,
+    "evictions": 10,
+    "bytes_paged_from_disk": 14802068,
+    "mean_page_latency_ms": 11.041169231108283,
+    "cold_start_ms": 264.639,
+    "warm_cache_hit_ms": 0.00134,
+    "prefetched_sequential_sweep_ms": 8.838
+  },
+  "navigation_pareto_frontier": [
+    {
+      "name": "PROMETHEUS-NANO-INT2 (H=24)",
+      "path": "exports/prometheus_nano_h24_int2.pic2",
+      "package_bytes": 2098,
+      "sha256": "24664a0d3b1366e6c5246473e80a7e73b2931b142fbf4a3f72e5ea392c72fb46",
+      "test128_clean_success": 0.015625,
+      "test128_noisy5_consensus_success": 0.0078125,
+      "capability_per_kilobyte": 0.0076,
+      "c99_packed_working_ram_bytes": null,
+      "mean_step_us": 3002.74
+    },
+    {
+      "name": "PROMETHEUS-NANO-SUB5K (H=24)",
+      "path": "exports/prometheus_nano_sub5k_h24.pico",
+      "package_bytes": 4172,
+      "sha256": "9719bda7f88197c985854f94ed8f971a54ae82f5098075f482c33774879543b3",
+      "test128_clean_success": 0.3671875,
+      "test128_noisy5_consensus_success": 0.3203125,
+      "capability_per_kilobyte": 0.0901,
+      "c99_packed_working_ram_bytes": 4764,
+      "mean_step_us": 2453.71
+    },
+    {
+      "name": "PROMETHEUS-NANO (H=32)",
+      "path": "exports/prometheus_nano_h32.pico",
+      "package_bytes": 5704,
+      "sha256": "0b4ba037549189e539105d5bf262981fa18af9bb8a476550f4c5491a91d60f3e",
+      "test128_clean_success": 0.546875,
+      "test128_noisy5_consensus_success": 0.453125,
+      "capability_per_kilobyte": 0.0982,
+      "c99_packed_working_ram_bytes": 6720,
+      "mean_step_us": 2559.14
+    },
+    {
+      "name": "PROMETHEUS-MICRO-H40",
+      "path": "exports/prometheus_micro_h40.pico",
+      "package_bytes": 7476,
+      "sha256": "5d4e6340fa3f7c4999296aa1e9a36ba8aeaa210042b21114b70a0d8a65a1b0e8",
+      "test128_clean_success": 0.6484375,
+      "test128_noisy5_consensus_success": 0.5234375,
+      "capability_per_kilobyte": 0.0888,
+      "c99_packed_working_ram_bytes": 8868,
+      "mean_step_us": 2928.02
+    },
+    {
+      "name": "PROMETHEUS-MICRO-H96-ADAPTIVE",
+      "path": "exports/prometheus_micro_h96_adaptive.pico",
+      "package_bytes": 38808,
+      "sha256": "5b75039967cfd6060f457159530c436137c7b558003bbfea5c0a0491f198aa13",
+      "test128_clean_success": 0.578125,
+      "test128_noisy5_consensus_success": 0.578125,
+      "capability_per_kilobyte": 0.0153,
+      "c99_packed_working_ram_bytes": 43104,
+      "mean_step_us": 2359.99
+    },
+    {
+      "name": "SONAPSE-PICO-1-TEACHER (H=256)",
+      "path": "checkpoints/upstream_baselines/pico1_teacher.pico",
+      "package_bytes": 129896,
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "test128_clean_success": 0.8515625,
+      "test128_noisy5_consensus_success": 0.7109375,
+      "capability_per_kilobyte": 0.0067,
+      "c99_packed_working_ram_bytes": 139440,
+      "mean_step_us": 2867.02
+    }
+  ],
+  "deployment_tiers": [
+    {
+      "tier": "PROMETHEUS-NANO",
+      "target_range": "5\u201332 KB",
+      "artifact": "exports/prometheus_nano_h32.pico",
+      "actual_bytes": 5704,
+      "sha256": "0b4ba037549189e539105d5bf262981fa18af9bb8a476550f4c5491a91d60f3e"
+    },
+    {
+      "tier": "PROMETHEUS-MICRO",
+      "target_range": "32\u2013128 KB",
+      "artifact": "exports/prometheus_micro_h96_adaptive.pico",
+      "actual_bytes": 38808,
+      "sha256": "5b75039967cfd6060f457159530c436137c7b558003bbfea5c0a0491f198aa13"
+    },
+    {
+      "tier": "PROMETHEUS-EDGE",
+      "target_range": "128 KB\u20131 MB",
+      "artifact": "exports/prometheus_edge_v1.prompk",
+      "actual_bytes": 514624,
+      "sha256": "a377a3ca300a1cfae6a798798d3e3100199e99670c7f0229d74b0b701939ff30",
+      "multitask_test_acc": {
+        "digits": 0.8844444444444445,
+        "audio": 0.8111111111111111,
+        "keydoor": 0.54,
+        "unit_chains": 0.6675,
+        "motion": 0.4825
+      }
+    },
+    {
+      "tier": "PROMETHEUS-CORE",
+      "target_range": "1\u20135 MB",
+      "artifact": "exports/prometheus_core_v1.prompk",
+      "actual_bytes": 2828032,
+      "sha256": "4af5526ca04b09fb2bf59182fe7ca1c125ff85be0a66b304c1b06f4b3b3321a0",
+      "multitask_test_acc": {
+        "digits": 0.9022222222222223,
+        "audio": 0.8,
+        "keydoor": 0.5675,
+        "unit_chains": 0.67,
+        "motion": 0.4225
+      }
+    },
+    {
+      "tier": "PROMETHEUS-EXTENDED",
+      "target_range": "5\u201350 MB",
+      "artifact": "exports/prometheus_extended_v1.prompk",
+      "actual_bytes": 14809408,
+      "active_resident_ram_bytes": 8343700,
+      "sha256": "c79c950c3f82fbe47bc98ad253cce20bf55be3e40f1178d3693500eeebdb444e",
+      "multitask_test_acc": {
+        "digits": 0.86,
+        "audio": 0.8244444444444444,
+        "keydoor": 0.555,
+        "unit_chains": 0.6625,
+        "motion": 0.5375
+      }
+    },
+    {
+      "tier": "PROMETHEUS-ATLAS",
+      "target_range": "Evidence-dependent",
+      "artifact": "exports/prometheus_atlas_system.json",
+      "total_combined_disk_bytes": 19382298
+    }
+  ],
+  "figures": [
+    "reports/figures/pareto_capability_vs_bytes.png",
+    "reports/figures/tiers_storage_vs_active_ram.png"
+  ]
+}

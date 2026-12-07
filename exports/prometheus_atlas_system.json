@@ -1,0 +1,37 @@
+{
+  "tier": "PROMETHEUS-ATLAS",
+  "description": "Modular teacher, flagship recurrent workspace, transplantable skill genomes, and disk-backed specialist intelligence system.",
+  "total_combined_disk_bytes": 19382298,
+  "components": [
+    {
+      "file": "exports/prometheus_nano_h32.pico",
+      "bytes": 5704,
+      "sha256": "0b4ba037549189e539105d5bf262981fa18af9bb8a476550f4c5491a91d60f3e"
+    },
+    {
+      "file": "exports/prometheus_micro_h96_adaptive.pico",
+      "bytes": 38808,
+      "sha256": "5b75039967cfd6060f457159530c436137c7b558003bbfea5c0a0491f198aa13"
+    },
+    {
+      "file": "exports/prometheus_edge_v1.prompk",
+      "bytes": 514624,
+      "sha256": "a377a3ca300a1cfae6a798798d3e3100199e99670c7f0229d74b0b701939ff30"
+    },
+    {
+      "file": "exports/prometheus_core_v1.prompk",
+      "bytes": 2828032,
+      "sha256": "4af5526ca04b09fb2bf59182fe7ca1c125ff85be0a66b304c1b06f4b3b3321a0"
+    },
+    {
+      "file": "exports/prometheus_extended_v1.prompk",
+      "bytes": 14809408,
+      "sha256": "c79c950c3f82fbe47bc98ad253cce20bf55be3e40f1178d3693500eeebdb444e"
+    },
+    {
+      "file": "checkpoints/prometheus_prime_flagship.pt",
+      "bytes": 1185722,
+      "sha256": "d5d4c6cff9581ddf6a967169b7502689f4b1b4c21925326326e56e100d022484"
+    }
+  ]
+}

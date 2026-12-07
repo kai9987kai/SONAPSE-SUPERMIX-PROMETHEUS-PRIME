@@ -1,0 +1,19 @@
+{
+  "profile": "flagship_cpu",
+  "device": "cpu",
+  "max_disk_budget_mb": 250,
+  "max_ram_budget_mb": 2048,
+  "seeds": [7, 23, 42],
+  "selection_split": "validation",
+  "sealed_test_split": "test",
+  "latent_dim": 64,
+  "hidden_dim": 64,
+  "expert_bottleneck": 32,
+  "top_k_experts": 2,
+  "max_cached_disk_experts": 2,
+  "structural_budget": {
+    "max_active_neurons": 64,
+    "max_synapses": 1536,
+    "min_synapses": 128
+  }
+}

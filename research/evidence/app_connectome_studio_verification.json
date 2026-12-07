@@ -1,0 +1,72 @@
+{
+  "actual_runtime_telemetry": {
+    "badge": "LIVE_MEASURED_TENSOR_TELEMETRY",
+    "intact_model": {
+      "keydoor_test_acc": 0.23,
+      "memory_fork_test_acc": 0.565,
+      "neuron_mean_abs_activity_first16": [
+        0.1541,
+        0.6424,
+        0.3854,
+        0.3165,
+        0.2979,
+        0.1858,
+        0.2623,
+        0.3337,
+        0.2673,
+        0.307,
+        0.2071,
+        0.4231,
+        0.2163,
+        0.2261,
+        0.4857,
+        0.249
+      ],
+      "expert_routing_distribution": [],
+      "expert_disagreement": 0.0,
+      "prediction_entropy": 1.4589,
+      "fast_weight_memory_frobenius_norm": 0.0
+    },
+    "after_causal_intervention": {
+      "keydoor_test_acc": 0.21,
+      "memory_fork_test_acc": 0.54,
+      "neuron_mean_abs_activity_first16": [
+        0.1965,
+        0.3829,
+        0.2291,
+        0.2899,
+        0.1938,
+        0.1845,
+        0.2754,
+        0.2968,
+        0.2295,
+        0.2551,
+        0.1851,
+        0.2794,
+        0.2046,
+        0.1912,
+        0.2722,
+        0.1702
+      ],
+      "expert_routing_distribution": [],
+      "expert_disagreement": 0.0,
+      "prediction_entropy": 1.5379,
+      "fast_weight_memory_frobenius_norm": 0.0
+    },
+    "causal_impact_delta": {
+      "keydoor_acc_delta": -0.02,
+      "memory_fork_acc_delta": -0.025
+    }
+  },
+  "explanatory_topology_summary": {
+    "badge": "ARCHITECTURAL_DIAGRAM_METADATA",
+    "modules": [
+      "MultimodalWorkspaceEncoder (9 modalities -> 64D shared workspace)",
+      "AdaptiveConnectomeCore (mode=gru, H=64)",
+      "GatedDeltaFastWeightMemory (enabled=False)",
+      "SparseSpecialistMixture (enabled=False, specialists=10)",
+      "FunctionPreservingRecurrentGraft (enabled=True)",
+      "EnsembleWorldModel (M=3 epistemic heads) + VerifierAndController"
+    ]
+  }
+}

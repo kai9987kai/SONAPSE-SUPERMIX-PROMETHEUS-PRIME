@@ -1,0 +1,431 @@
+{
+  "pico1_replication": {
+    "bytes": 129896,
+    "verified_actual_parameters": 241412,
+    "upstream_paper_reported_parameters_typo": 219092,
+    "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+    "clean_test0_200": {
+      "n_episodes": 200,
+      "solved": 166,
+      "success_rate": 0.83,
+      "resource_collection_rate": 0.9540000000000001,
+      "total_env_steps": 8563
+    },
+    "clean_test0_200_ego": {
+      "n_episodes": 200,
+      "solved": 166,
+      "success_rate": 0.83,
+      "resource_collection_rate": 0.9540000000000001,
+      "total_env_steps": 8563
+    },
+    "clean_test0_128": {
+      "n_episodes": 128,
+      "solved": 109,
+      "success_rate": 0.8515625,
+      "resource_collection_rate": 0.9625000000000001,
+      "total_env_steps": 5334
+    },
+    "noisy5_paired_200_raw": {
+      "n_episodes": 200,
+      "solved": 20,
+      "success_rate": 0.1,
+      "resource_collection_rate": 0.5670000000000001,
+      "total_env_steps": 11672
+    },
+    "noisy5_paired_200_ego": {
+      "n_episodes": 200,
+      "solved": 138,
+      "success_rate": 0.69,
+      "resource_collection_rate": 0.9130000000000001,
+      "total_env_steps": 9574
+    },
+    "noisy5_official_200_raw": {
+      "n_episodes": 200,
+      "solved": 17,
+      "success_rate": 0.085,
+      "resource_collection_rate": 0.581,
+      "total_env_steps": 11752
+    },
+    "noisy5_official_200_ego": {
+      "n_episodes": 200,
+      "solved": 147,
+      "success_rate": 0.735,
+      "resource_collection_rate": 0.9380000000000002,
+      "total_env_steps": 9585
+    },
+    "random_baseline_200": {
+      "n_episodes": 200,
+      "solved": 0,
+      "success_rate": 0.0,
+      "resource_collection_rate": 0.171,
+      "total_env_steps": 12000
+    },
+    "rule_mapper_baseline_200": {
+      "n_episodes": 200,
+      "solved": 18,
+      "success_rate": 0.09,
+      "resource_collection_rate": 0.4160000000000001,
+      "total_env_steps": 11437
+    }
+  },
+  "distillation_and_row_scaling": {
+    "ascent_core28_5k": {
+      "bytes": 4888,
+      "clean_200_success": 0.66,
+      "noisy5_ego_200_success": 0.53,
+      "row_scaled_int4_snr_db": 116.466,
+      "matrix_scaled_int4_snr_db": 15.991,
+      "snr_gain_db": 100.475,
+      "matrix_scaled_clean_200_success": 0.41
+    },
+    "argon_sub5kb_eval_only": {
+      "bytes": 4572,
+      "compression_ratio_vs_pico1": 28.41,
+      "sha256": "823a94f96a8aa6f26f81dfc2895039419e1b7441d2fbb10fb0c413d3fe48399d",
+      "test0_200_clean": 0.46,
+      "test0_plus100k_128_clean": 0.6015625
+    }
+  },
+  "corruption_8regime_suite": {
+    "iid_5pct": {
+      "raw_success": 0.13,
+      "ego_consensus_success": 0.73,
+      "delta_pp": 60.0,
+      "paired_bootstrap": {
+        "mean_a": 0.13,
+        "mean_b": 0.73,
+        "mean_diff": 0.6,
+        "ci95_low": 0.5,
+        "ci95_high": 0.7,
+        "wins_b": 61,
+        "wins_a": 1,
+        "ties": 38
+      }
+    },
+    "temporal_correlated_5pct": {
+      "raw_success": 0.13,
+      "ego_consensus_success": 0.71,
+      "delta_pp": 58.0,
+      "paired_bootstrap": {
+        "mean_a": 0.13,
+        "mean_b": 0.71,
+        "mean_diff": 0.58,
+        "ci95_low": 0.48,
+        "ci95_high": 0.68,
+        "wins_b": 59,
+        "wins_a": 1,
+        "ties": 40
+      }
+    },
+    "sensor_dropout_15pct": {
+      "raw_success": 0.65,
+      "ego_consensus_success": 0.73,
+      "delta_pp": 8.0,
+      "paired_bootstrap": {
+        "mean_a": 0.65,
+        "mean_b": 0.73,
+        "mean_diff": 0.08,
+        "ci95_low": -0.03,
+        "ci95_high": 0.19,
+        "wins_b": 21,
+        "wins_a": 13,
+        "ties": 66
+      }
+    },
+    "missing_obs_20pct": {
+      "raw_success": 0.46,
+      "ego_consensus_success": 0.73,
+      "delta_pp": 27.0,
+      "paired_bootstrap": {
+        "mean_a": 0.46,
+        "mean_b": 0.73,
+        "mean_diff": 0.27,
+        "ci95_low": 0.17,
+        "ci95_high": 0.38,
+        "wins_b": 32,
+        "wins_a": 5,
+        "ties": 63
+      }
+    },
+    "structured_row_25pct": {
+      "raw_success": 0.26,
+      "ego_consensus_success": 0.71,
+      "delta_pp": 45.0,
+      "paired_bootstrap": {
+        "mean_a": 0.26,
+        "mean_b": 0.71,
+        "mean_diff": 0.45,
+        "ci95_low": 0.35,
+        "ci95_high": 0.55,
+        "wins_b": 46,
+        "wins_a": 1,
+        "ties": 53
+      }
+    },
+    "delayed_1step": {
+      "raw_success": 0.28,
+      "ego_consensus_success": 0.08,
+      "delta_pp": -20.0,
+      "paired_bootstrap": {
+        "mean_a": 0.28,
+        "mean_b": 0.08,
+        "mean_diff": -0.2,
+        "ci95_low": -0.3,
+        "ci95_high": -0.1,
+        "wins_b": 5,
+        "wins_a": 25,
+        "ties": 70
+      }
+    },
+    "common_mode_10pct": {
+      "raw_success": 0.51,
+      "ego_consensus_success": 0.72,
+      "delta_pp": 21.0,
+      "paired_bootstrap": {
+        "mean_a": 0.51,
+        "mean_b": 0.72,
+        "mean_diff": 0.21,
+        "ci95_low": 0.09,
+        "ci95_high": 0.32,
+        "wins_b": 28,
+        "wins_a": 7,
+        "ties": 65
+      }
+    },
+    "unseen_rooms_noisy": {
+      "raw_success": 0.12,
+      "ego_consensus_success": 0.56,
+      "delta_pp": 44.0,
+      "paired_bootstrap": {
+        "mean_a": 0.12,
+        "mean_b": 0.56,
+        "mean_diff": 0.44,
+        "ci95_low": 0.33,
+        "ci95_high": 0.55,
+        "wins_b": 48,
+        "wins_a": 4,
+        "ties": 48
+      }
+    },
+    "unseen_corridors_noisy": {
+      "raw_success": 0.11,
+      "ego_consensus_success": 0.67,
+      "delta_pp": 56.0,
+      "paired_bootstrap": {
+        "mean_a": 0.11,
+        "mean_b": 0.67,
+        "mean_diff": 0.56,
+        "ci95_low": 0.45,
+        "ci95_high": 0.66,
+        "wins_b": 58,
+        "wins_a": 2,
+        "ties": 40
+      }
+    }
+  },
+  "cross_runtime_parity": {
+    "pytorch_fp32": {
+      "steps_compared": 947,
+      "action_matches": 947,
+      "action_parity_pct": 100.0,
+      "max_abs_logit_diff_vs_numpy": 1.9073486328125e-06,
+      "mean_step_latency_us": 730.59
+    },
+    "numpy_fp32": {
+      "steps_compared": 947,
+      "action_matches": 947,
+      "action_parity_pct": 100.0,
+      "max_abs_logit_diff_vs_numpy": 0.0,
+      "mean_step_latency_us": 147.03
+    },
+    "c99_fp32": {
+      "steps_compared": 947,
+      "action_matches": 947,
+      "action_parity_pct": 100.0,
+      "max_abs_logit_diff_vs_numpy": 2.86102294921875e-06,
+      "mean_step_latency_us": 74.72,
+      "heap_weight_bytes": 29024,
+      "state_scratch_bytes": 800
+    },
+    "c99_packed": {
+      "steps_compared": 947,
+      "action_matches": 947,
+      "action_parity_pct": 100.0,
+      "max_abs_logit_diff_vs_numpy": 2.86102294921875e-06,
+      "mean_step_latency_us": 92.6,
+      "heap_weight_bytes": 4918,
+      "state_scratch_bytes": 800
+    },
+    "c99_mmap_stream": {
+      "steps_compared": 947,
+      "action_matches": 947,
+      "action_parity_pct": 100.0,
+      "max_abs_logit_diff_vs_numpy": 2.86102294921875e-06,
+      "mean_step_latency_us": 94.38,
+      "heap_weight_bytes": 1376,
+      "state_scratch_bytes": 800
+    }
+  },
+  "wasm_artifact": {
+    "path": "runtime_wasm/prometheus_pico.wasm",
+    "bytes": 1122644,
+    "sha256": "475e54c78888809d5975082aeabe7d300012bd60aca1d6c40af167dfb2b396b2"
+  },
+  "container_migration": {
+    "original_v1_bytes": 4888,
+    "migrated_pic2_v2_bytes": 4290,
+    "roundtrip_v1_bytes": 4910,
+    "v2_test50_success": 0.62,
+    "roundtrip_v1_test50_success": 0.62
+  },
+  "wordnet_lexical_audit": {
+    "lexical": {
+      "char_ngram_heuristic": {
+        "n": 1000,
+        "accuracy": 0.804,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 222,
+            "accuracy": 0.18468468468468469
+          },
+          "low_overlap": {
+            "n": 94,
+            "accuracy": 0.8404255319148937
+          },
+          "high_overlap": {
+            "n": 684,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "edit_distance_heuristic": {
+        "n": 1000,
+        "accuracy": 0.775,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 222,
+            "accuracy": 0.22522522522522523
+          },
+          "low_overlap": {
+            "n": 94,
+            "accuracy": 0.6382978723404256
+          },
+          "high_overlap": {
+            "n": 684,
+            "accuracy": 0.9722222222222222
+          }
+        }
+      },
+      "lexical_overlap_heuristic": {
+        "n": 1000,
+        "accuracy": 0.687,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 222,
+            "accuracy": 0.21621621621621623
+          },
+          "low_overlap": {
+            "n": 94,
+            "accuracy": 0.2553191489361702
+          },
+          "high_overlap": {
+            "n": 684,
+            "accuracy": 0.8991228070175439
+          }
+        }
+      },
+      "cooccurrence_dictionary": {
+        "n": 1000,
+        "accuracy": 0.294,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 222,
+            "accuracy": 0.22972972972972974
+          },
+          "low_overlap": {
+            "n": 94,
+            "accuracy": 0.19148936170212766
+          },
+          "high_overlap": {
+            "n": 684,
+            "accuracy": 0.32894736842105265
+          }
+        }
+      }
+    },
+    "lexical_hard": {
+      "char_ngram_heuristic": {
+        "n": 1000,
+        "accuracy": 0.261,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 945,
+            "accuracy": 0.25502645502645505
+          },
+          "low_overlap": {
+            "n": 54,
+            "accuracy": 0.35185185185185186
+          },
+          "high_overlap": {
+            "n": 1,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "edit_distance_heuristic": {
+        "n": 1000,
+        "accuracy": 0.256,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 945,
+            "accuracy": 0.26031746031746034
+          },
+          "low_overlap": {
+            "n": 54,
+            "accuracy": 0.16666666666666666
+          },
+          "high_overlap": {
+            "n": 1,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "lexical_overlap_heuristic": {
+        "n": 1000,
+        "accuracy": 0.262,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 945,
+            "accuracy": 0.25925925925925924
+          },
+          "low_overlap": {
+            "n": 54,
+            "accuracy": 0.2962962962962963
+          },
+          "high_overlap": {
+            "n": 1,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "cooccurrence_dictionary": {
+        "n": 1000,
+        "accuracy": 0.276,
+        "by_overlap_stratum": {
+          "zero_overlap": {
+            "n": 945,
+            "accuracy": 0.2740740740740741
+          },
+          "low_overlap": {
+            "n": 54,
+            "accuracy": 0.2962962962962963
+          },
+          "high_overlap": {
+            "n": 1,
+            "accuracy": 1.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "evaluation": {
+    "vocab_size": 484,
+    "prometheus_tied_gru_lm": {
+      "parameters": 37440,
+      "heldout_nll_nats": 3.3705,
+      "heldout_bits_per_token": 4.8627
+    },
+    "matched_conventional_ff_lm": {
+      "parameters": 22716,
+      "heldout_nll_nats": 3.1374,
+      "heldout_bits_per_token": 4.5263
+    },
+    "retrieval_assisted_4way_accuracy": 1.0
+  },
+  "sample_interactions": [
+    {
+      "route": "specialist_arithmetic",
+      "reply": "144 / 12 = 12",
+      "uncertainty": 0.01
+    },
+    {
+      "route": "persistent_memory_write",
+      "reply": "Stored in bounded user memory: 'Preferred deployment tier is PROMETHEUS-MICRO at 48 KB'.",
+      "uncertainty": 0.0,
+      "memory_stats": {
+        "episodic_entries": 1,
+        "semantic_concepts": 0,
+        "deduplicated_writes": 0,
+        "evictions": 0,
+        "total_memory_bytes": 520
+      }
+    },
+    {
+      "route": "user_persistent_memory",
+      "reply": "From saved memory: Preferred deployment tier is PROMETHEUS-MICRO at 48 KB",
+      "uncertainty": 0.532
+    },
+    {
+      "route": "low_confidence_abstention_with_compact_draft",
+      "reply": "[High uncertainty=0.99; outside grounded index] Compact GRU draft: .",
+      "uncertainty": 0.99
+    },
+    {
+      "route": "compact_gru_free_generation",
+      "reply": "relates to to",
+      "uncertainty": 0.638
+    }
+  ]
+}

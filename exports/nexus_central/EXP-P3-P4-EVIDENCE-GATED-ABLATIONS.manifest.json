@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-P3-P4-EVIDENCE-GATED-ABLATIONS",
+  "parent_experiment_ids": [],
+  "project_id": "SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "programme": "shared",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "git_revision": "0.1.0-local",
+  "source_modified": false,
+  "adapter_version": "0.1.0",
+  "protocol": "phase3_4_matched_3seed_ablations_and_local_plasticity",
+  "hypothesis": "Falsifiably evaluate biological connectome topology, sparse Tether specialists, neural grafts, fast-weight memory, Q-Labs Dust, counterfactual credit, continual importance+replay, skill genomes, and post-lesion regeneration.",
+  "architecture_identity": "PROMETHEUS-PRIME-EVIDENCE-SELECTED",
+  "dataset_identity": "Kai9987kai/supermix-dataproject",
+  "dataset_revision": "6372cd07d98afe70502529d942ac068e2be63c5b",
+  "training_config": {},
+  "random_seed": null,
+  "baseline_identity": null,
+  "hardware_info": {
+    "platform": "Windows-10-10.0.28120-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "device": "cpu"
+  },
+  "dependency_versions": {
+    "python": "3.11.1",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4"
+  },
+  "start_timestamp": "2026-12-07T22:12:02.072876+00:00",
+  "end_timestamp": "2026-12-07T22:12:02.072876+00:00",
+  "status": "completed",
+  "runtime_tier": "pilot",
+  "computational_budget": {
+    "device": "cpu"
+  },
+  "training_steps": 0,
+  "environment_interactions": 0,
+  "evaluation_metrics": {
+    "connectome_bio_val_acc": 0.49523809523809526,
+    "connectome_shuffled_val_acc": 0.49238095238095236,
+    "connectome_gru_val_acc": 0.4685714285714286,
+    "tether_double_corrupt_acc": 0.9059259259259259,
+    "graft_intact_val_acc": 0.5677083333333334,
+    "graft_nograft_val_acc": 0.2916666666666667,
+    "graft_shuffled_val_acc": 0.25,
+    "dust_step_nondiff_acc": 0.8644444444444446,
+    "es_step_nondiff_acc": 0.682962962962963,
+    "counterfactual_credit_pair_acc": 0.2511111111111111,
+    "ordinary_sup_pair_acc": 0.24888888888888885,
+    "continual_naive_acc": 0.4615873015873016,
+    "regeneration_structural_acc": 0.4885714285714286,
+    "regeneration_static_acc": 0.5047619047619047
+  },
+  "metric_definitions": {},
+  "sonapse_telemetry": null,
+  "supermix_telemetry": null,
+  "raw_artifact_refs": [],
+  "checkpoint_refs": [
+    "checkpoints/prometheus_prime_flagship.pt",
+    "exports/skill_keydoor_r8.genome.npz"
+  ],
+  "statistical_results": {},
+  "failure_classifications": [],
+  "known_limitations": [],
+  "evidence_quality": "controlled_experiment",
+  "integrity_hash": "5744b9ada41f14b07b38fc97ed540c5ad8c88e345204941c29a330ab9a110332"
+}

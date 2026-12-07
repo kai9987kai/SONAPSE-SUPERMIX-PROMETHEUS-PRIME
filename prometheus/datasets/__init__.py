@@ -1,0 +1,51 @@
+"""Dataset engineering and adaptive curriculum package for PROMETHEUS PRIME."""
+from .dataproject import (
+    CONFIG_METADATA,
+    CURRICULUM_10_STAGES,
+    HF_REPO_ID,
+    HF_REVISION,
+    PREPROCESSING_VERSION,
+    AdaptiveCurriculumScheduler,
+    DataprojectSample,
+    SupermixDataprojectLoader,
+    featurize_payload,
+    resolve_cache_dir,
+)
+
+from .task_builders import (
+    KEYDOOR_ACTIONS,
+    MEMORY_FORK_VOCAB,
+    build_counterfactual_pair_dataset,
+    build_digits_and_paired_multimodal,
+    build_keydoor_dataset,
+    build_memory_fork_dataset,
+    build_mesh_passage_dataset,
+    build_phone_motion_dataset,
+    build_unit_chains_dataset,
+    encode_handwritten_image,
+    encode_spoken_audio,
+)
+
+__all__ = [
+    "HF_REPO_ID",
+    "HF_REVISION",
+    "PREPROCESSING_VERSION",
+    "CONFIG_METADATA",
+    "CURRICULUM_10_STAGES",
+    "DataprojectSample",
+    "SupermixDataprojectLoader",
+    "AdaptiveCurriculumScheduler",
+    "featurize_payload",
+    "resolve_cache_dir",
+    "MEMORY_FORK_VOCAB",
+    "KEYDOOR_ACTIONS",
+    "encode_handwritten_image",
+    "encode_spoken_audio",
+    "build_memory_fork_dataset",
+    "build_keydoor_dataset",
+    "build_digits_and_paired_multimodal",
+    "build_phone_motion_dataset",
+    "build_mesh_passage_dataset",
+    "build_counterfactual_pair_dataset",
+    "build_unit_chains_dataset",
+]

@@ -1,0 +1,26 @@
+{
+  "model_used": "exports/prometheus_micro_h40.pico",
+  "model_bytes": 7476,
+  "clean_episode": {
+    "solved": false,
+    "collected": 4,
+    "steps": 60,
+    "c99_parity_pct": 100.0
+  },
+  "noisy5_without_consensus": {
+    "solved": false,
+    "collected": 4,
+    "steps": 60
+  },
+  "noisy5_with_consensus": {
+    "solved": false,
+    "collected": 4,
+    "steps": 60,
+    "c99_parity_pct": 100.0
+  },
+  "unseen_rooms_3d_scenario": {
+    "solved": false,
+    "collected": 3,
+    "steps": 60
+  }
+}

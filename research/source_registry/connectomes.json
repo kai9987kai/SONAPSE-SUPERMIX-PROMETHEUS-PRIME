@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "connectome_assets": [
+    {
+      "id": "malecns_hemispheres_256",
+      "repo": "Kai9987kai/SUPERMIX-CHECKPOINTS",
+      "path": "checkpoints/0ff7f4079ab30329_malecns_hemispheres_256.npz",
+      "organism": "Drosophila melanogaster (MaleCNS coarsened 256-module bilateral connectome)",
+      "use_policy": "Optional structural motif/coarsened prior; must beat degree-preserving shuffle & small-world controls to enable by default (Campaign III R-CNS-006 showed raw adjacency alone gave -0.11% loss, p>=0.63)."
+    },
+    {
+      "id": "malecns_hemispheres_384",
+      "repo": "Kai9987kai/supermix-v93",
+      "path": "data/malecns_hemispheres_384.npz",
+      "organism": "Drosophila melanogaster (MaleCNS 384-unit hemispheric module graph)",
+      "use_policy": "Structural motif & E/I balance extraction prior."
+    },
+    {
+      "id": "malecns_modules_512",
+      "repo": "Kai9987kai/supermix-v91",
+      "path": "datasets/v91_malecns/malecns_modules_512.npz",
+      "organism": "Drosophila melanogaster (MaleCNS 512 functional modules)",
+      "use_policy": "Graph coarsening & modular sparsity comparison."
+    },
+    {
+      "id": "sonapse_scx_capsules",
+      "repo": "Kai9987kai/SONAPSE-CHECKPOINTS",
+      "paths": [
+        "checkpoints/08fefbd600465bc4_recursive_parent.scx",
+        "checkpoints/17ddcd9aaa98ebfa_fractal_lazy.scx",
+        "checkpoints/37a4baf3c9409d46_demo.scx"
+      ],
+      "organism": "Synthetic SONAPSE-SCX nervous system capsules",
+      "use_policy": "Recurrent motif & checkpoint lineage inspection."
+    },
+    {
+      "id": "confluence_sign_memory_34",
+      "repo": "Kai9987kai/SONAPSE-CONFLUENCE",
+      "path": "exports/environment.cfl",
+      "sha256": "281a017dc4de5450ea34c5fa95d6b2727802d6bdb421213230f14ac72d2d0779",
+      "organism": "Synthetic 34-compartment causal sign-memory circuit (MIT)",
+      "use_policy": "Tested recurrent memory microcircuit motif."
+    }
+  ]
+}

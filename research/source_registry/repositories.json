@@ -1,0 +1,1115 @@
+{
+  "schema_version": "1.0.0",
+  "total_public_github_repos_scanned": 280,
+  "catalogued_repositories": [
+    {
+      "requested_name": "SONAPSE-central",
+      "resolved_name": "SONAPSE-central",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-central",
+      "commit_hash": "45cc4dd41b88468277ba1e21c3203db841cab4d5",
+      "licence": "MIT",
+      "size_kb": 964,
+      "description": "SONAPSE-CENTRAL is the longitudinal research programme for:  Connectome research & synthetic neurons Structural plasticity, pruning, and neurogenesis Dual-soma axonal grafts & dendritic integration Neuromodulation, developmental intelligence, and computational imagination Connectome exchange (SONAPSE-SCX) and regenerative intelligence",
+      "resolution_note": "Direct match",
+      "architecture": "nexus-research>=0.1.0 longitudinal evidence registry & schema package",
+      "relevant_files": [
+        "packages/nexus_research/src/nexus_research/schemas.py",
+        "research/mechanism_selection_matrix.md",
+        "research/SCIENTIFIC_REPORT_all.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [
+        "Importance-weighted memory protection (-0.037 old-task MSE vs random across 4x8 tasks)",
+        "ONEIRIS continuing genuine trained states reduces held-out drift"
+      ],
+      "negative_findings": [
+        "Indiscriminate biological connectome wiring fails R-CNS-006 (-0.11% loss, p>=0.63)",
+        "Unbounded stack complexity loses to simpler adaptive cores"
+      ],
+      "inconclusive_findings": [
+        "Distributed MOLT memory traces (+0.32 choice, 3 seeds only)"
+      ],
+      "known_issues": [
+        "Hard parameter masks trade off new-task plasticity vs soft anchors"
+      ],
+      "evidence_for_reuse": "Canonical ExperimentManifest schema and Campaign II/III empirical priors for architecture selection controller.",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-central",
+      "resolved_name": "SUPERMIX-central",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SUPERMIX-central",
+      "commit_hash": "96742d0aaea0a5260434449ac6940ef124f02d4a",
+      "licence": "MIT",
+      "size_kb": 1357,
+      "description": "UPERMIX-CENTRAL is the longitudinal research programme for:  Machine-learning architectures & Mixture-of-Experts (MoE) routing Model training, continuation, grafting, and distillation Specialist model communication & continual learning Failure-guided learning (SUPERMIX-ANTIPODE) and evaluation Mixture-of-Experts ",
+      "resolution_note": "Direct match",
+      "architecture": "SUPERMIX longitudinal evaluation & MoE/reliability evidence bank",
+      "relevant_files": [
+        "research/campaign_iii/reports/BEST_SUPPORTED_MECHANISMS.md",
+        "research/campaign_iii/expert_specialisation.py"
+      ],
+      "checkpoints": [],
+      "positive_findings": [
+        "Tether specialist reliability (+17 to +23 pts under double specialist failure, zero clean cost)",
+        "FAULTLINE worst-condition ensemble selection (0.18-0.20 vs 0.47 worst-group error)"
+      ],
+      "negative_findings": [
+        "Context-prototype hard routing collapses under marker rotation (-3.87)",
+        "ANTIPODE unweighted negative-only curriculum <= positive fine-tuning"
+      ],
+      "inconclusive_findings": [
+        "Supermix v93 neurogenesis gain (+18.4 pts over v89, single family unisolated)"
+      ],
+      "known_issues": [
+        "Tether fails under 100% common-mode correlated corruption without diverse teachers"
+      ],
+      "evidence_for_reuse": "Directly informs PROMETHEUS VerifierAndController reliability weighting and sparse expert routing.",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "supermix-dataproject",
+      "resolved_name": "supermix-dataproject",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/supermix-dataproject",
+      "commit_hash": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "licence": "MIT",
+      "size_kb": 25164,
+      "description": "Multimodal dataset fixtures, manifests and provenance-aware web imports for SUPERMIX",
+      "resolution_note": "Direct match",
+      "architecture": "Unified JSON-in-Parquet multimodal benchmark & training suite (38 configs, 268,202 rows)",
+      "relevant_files": [
+        "README.md",
+        "data/<config>/{train,validation,test}.parquet"
+      ],
+      "checkpoints": [],
+      "positive_findings": [
+        "Spelling-controlled lexical_hard exposes surface-overlap shortcuts",
+        "Matched counterfactual configs (contrast, rain_garden, ledger_restore, plan_verification) isolate causal credit"
+      ],
+      "negative_findings": [
+        "Derived time windows and counterfactual pairs are non-independent observations"
+      ],
+      "inconclusive_findings": [],
+      "known_issues": [
+        "Mixed per-configuration licences (CC0-1.0, WordNet-3.0, CC-BY-4.0, CC-BY-SA-4.0) require per-config attribution"
+      ],
+      "evidence_for_reuse": "Primary multimodal training, counterfactual, lexical, and continual-learning foundation.",
+      "independently_replicated": true
+    },
+    {
+      "requested_name": "Supermix",
+      "resolved_name": "Supermix",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Supermix",
+      "commit_hash": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+      "licence": "MIT",
+      "size_kb": 398234,
+      "description": "Supermix is the active monorepo for the current Supermix desktop app, the Omni Collective training line, specialist model experiments, benchmark tooling, and local-first packaging flow.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-PICO",
+      "resolved_name": "SONAPSE-PICO",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO",
+      "commit_hash": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "licence": "MIT",
+      "size_kb": 164,
+      "description": "Megabyte-scale standalone recurrent agents. Train with teachers, distil, prune and quantize, then deploy a single .pico file that runs on NumPy alone.",
+      "resolution_note": "Direct match",
+      "architecture": "GRUPolicy(in_dim=55, hidden=256), 219,092 params, .pico v1 row-scaled INT4 container (129,896 B)",
+      "relevant_files": [
+        "src/sonapse_pico/env.py",
+        "src/sonapse_pico/runtime.py",
+        "exports/pico-1/model.pico"
+      ],
+      "checkpoints": [
+        "exports/pico-1/model.pico (129,896 B, sha256=96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5)"
+      ],
+      "positive_findings": [
+        "83.0% clean success on TEST0..+199 (166/200), 85.2% on TEST0..+127 (109/128)",
+        "Row-wise FP16-scaled INT4 achieves +5.48 dB SNR over matrix-wise INT4"
+      ],
+      "negative_findings": [
+        "Degrades to 8.5%-10.0% under 5% i.i.d. observation bit-flip noise without sensory consensus"
+      ],
+      "inconclusive_findings": [],
+      "known_issues": [
+        "Odd input dimension (55) requires flat nibble indexing rather than row byte alignment"
+      ],
+      "evidence_for_reuse": "Independently replicated by GPT-6.2 Astra, Gemini 4 Argon, and Gemini 4 Neon; v1 format baseline.",
+      "independently_replicated": true
+    },
+    {
+      "requested_name": "SONAPSE-PICO2",
+      "resolved_name": "SONAPSE-PICO2",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO2",
+      "commit_hash": "40b4d35f6ff6642704b4dd41b6e3f41927a97900",
+      "licence": "MIT",
+      "size_kb": 425,
+      "description": "Open web/index.html in a WebAssembly-capable browser. It embeds the compiled C engine and four trained policies, works from disk, and supports local model files. Select Step or Run to collect five resources within sixty moves. The browser uses a separate deterministic layout generator. Scientific scores use the original PICO simulator.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-PICO-ASCENT",
+      "resolved_name": "SONAPSE-PICO-ASCENT",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT",
+      "commit_hash": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "licence": "NOASSERTION",
+      "size_kb": 3025,
+      "description": "A reproducible research platform for ultra-compact recurrent GridWorld agents. It covers four things:  exact reproduction of the PICO-1 teacher (129,896 B) and Argon's 4,572 B student; a distillation ladder from 444 B to 9.8 KB; a sensory consensus filter compressed from 4,112 B to 548 B with no measured loss; a parity-verified C99 runtime, a brows",
+      "resolution_note": "Direct match",
+      "architecture": "Sub-10KB distilled recurrent GridWorld agents (.pico v1 & PIC2 v2) + torus ASCE filters (c100/c292/c548)",
+      "relevant_files": [
+        "docs/CONTRIBUTIONS.md",
+        "models/finalists/ascent_core28_5k.pico",
+        "models/finalists/ascent_nano9_1k.pico"
+      ],
+      "checkpoints": [
+        "ascent_core28_5k.pico (4,888 B, H=28, 7,256 params, sha256=89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453)",
+        "ascent_micro14_2k5.pico (2,480 B, H=14)",
+        "ascent_nano9_1k.pico (955 B, H=9, PIC2 INT3)",
+        "ascent_pico4_512.pico (444 B, H=4, PIC2 INT3)"
+      ],
+      "positive_findings": [
+        "Core28 + c548 (5,436 B total) achieves 67.7% clean / 56.8% 15%-noisy across 512 episodes",
+        "100% Python/C99 step parity across 2,287 TEST0 actions"
+      ],
+      "negative_findings": [
+        "PIC2 v0.2 expanded INT2/INT3 to FP32 at load time until packed bitstream streaming was added in v0.3"
+      ],
+      "inconclusive_findings": [],
+      "known_issues": [
+        "Strict Linux glibc -std=c99 requires _POSIX_C_SOURCE >= 199309L for clock_gettime"
+      ],
+      "evidence_for_reuse": "Proven teacher-student DAgger+QAT distillation and torus observation consensus.",
+      "independently_replicated": true
+    },
+    {
+      "requested_name": "SONAPSE-PLATONIC",
+      "resolved_name": "SONAPSE-PLATONIC",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-PLATONIC",
+      "commit_hash": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+      "licence": "MIT",
+      "size_kb": 225,
+      "description": "Representation alignment (Plato's Key\u2013style Procrustes and alternatives), latent packets, multi-teacher distillation, selective fine-tuning (LoRA, preservation losses), reversible structural pruning with a lifecycle state machine, causal importance, Platonic pruning, neurogenesis, neural grafts into SONAPSE-topology connectomes, continual learning ",
+      "resolution_note": "Direct match",
+      "architecture": "Closed-form Orthogonal Procrustes, Rank-k Procrustes, Ridge/Linear adapters, CKA & mutual-kNN diagnostics",
+      "relevant_files": [
+        "experiments/e01_e04_alignment.py",
+        "experiments/e05_e09_distil_prune.py",
+        "experiments/e10_e15_structure.py"
+      ],
+      "checkpoints": [],
+      "positive_findings": [
+        "Orthogonal Procrustes significantly boosts zero-shot frozen-readout transfer across heterogeneous latent spaces"
+      ],
+      "negative_findings": [
+        "Unconstrained retrained linear readouts absorb orthogonal rotations (0.0% delta over unaligned features)"
+      ],
+      "inconclusive_findings": [
+        "Rank-k truncated Procrustes helps under unshared outlier noise but showed negative E2 pilot in AEGIS"
+      ],
+      "known_issues": [
+        "Requires paired anchor batch to estimate R = U V^T"
+      ],
+      "evidence_for_reuse": "Provides zero-shot adapter alignment for grafting incompatible teacher representations.",
+      "independently_replicated": true
+    },
+    {
+      "requested_name": "SONAPSE-MICROLEX",
+      "resolved_name": "SONAPSE-MICROLEX",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-MICROLEX",
+      "commit_hash": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "licence": "MIT",
+      "size_kb": 1801,
+      "description": "SONAPSE-MICROLEX investigates how much useful language-model capability can be retained under extremely small storage budgets. It combines a compact binary model format, mixed-precision weight compression, reproducible evaluation and CPU/browser inference without requiring a cloud model service.",
+      "resolution_note": "Direct match",
+      "architecture": "MLEX v1 zlib+SHA256 container, Rayling w=72 & tied-embedding GRU w=40 with calibration-driven INT4/INT8 allocation",
+      "relevant_files": [
+        "microlex.py",
+        "runtime.py",
+        "campaign.py",
+        "train.py"
+      ],
+      "checkpoints": [
+        "exports/gru-23-row4.microlex (54,017 B)",
+        "exports/gru-23-matrix4.microlex (42,131 B)",
+        "exports/gru-23-int8.microlex (88,848 B)"
+      ],
+      "positive_findings": [
+        "Lossless repack reduces row-INT4 Rayling from 147,781 B to 124,010 B with identical weights",
+        "Calibration-selected mixed INT4/INT8 improves held-out test loss from 5.23894 to 5.15186 bits/target at 143,028 B"
+      ],
+      "negative_findings": [
+        "Uniform matrix-scaled INT4 degrades bits/target sharply relative to row-scaled INT4"
+      ],
+      "inconclusive_findings": [
+        "Upstream public test split was previously inspected by upstream authors"
+      ],
+      "known_issues": [
+        "Small dialogue corpora do not confer general LLM capability"
+      ],
+      "evidence_for_reuse": "Direct blueprint for PROMETHEUS adaptive-precision connectome and honest vocabulary+scale byte accounting.",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-SUPERMIX-PROMETHEAN",
+      "resolved_name": "SONAPSE-SUPERMIX-PROMETHEAN",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+      "commit_hash": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+      "licence": "UNSPECIFIED_CHECK_REPO",
+      "size_kb": 449,
+      "description": "PROMETHEAN tests whether independently trained neural regions can exchange internal representations (closed-form Plato's Key style alignment), learn without backpropagation (Q Labs Dust, reduced scale), restructure themselves (growth and pruning), and consolidate into a small standalone model. It is a self-contained project built from PROMPT.md. It",
+      "resolution_note": "Direct match",
+      "architecture": "Shared latent workspace + Q-Labs Dust forward-only estimator + node perturbation + Procrustes grafts",
+      "relevant_files": [
+        "docs/DUST_REPRODUCTION.md",
+        "docs/PRIOR_ART.md",
+        "docs/ABLATION_REPORT.md"
+      ],
+      "checkpoints": [
+        "promethean_live_nodepert_20261202-230524.npz (4,141 B)",
+        "promethean_live_nodepert_20261202-230524_int8.npz (2,295 B)"
+      ],
+      "positive_findings": [
+        "Q-Labs Dust chunk-centred activation perturbation halves gradient variance vs antithetic node perturbation and beats parameter-space ES by +4.7 to +8.1 pp across ReLU/Step/Quantised activations"
+      ],
+      "negative_findings": [
+        "At matched compute/wall-clock on differentiable MLPs, backprop completes ~9.6x more steps/s and edges Dust on 4/5 seeds (-0.6 to -1.3 pp)"
+      ],
+      "inconclusive_findings": [
+        "Hadamard-cycle orthogonal probes not yet tested on recurrent connectomes"
+      ],
+      "known_issues": [
+        "Dust step costs ~6.4x FLOPs of backprop at K=16 draws per layer"
+      ],
+      "evidence_for_reuse": "Verified Q-Labs Dust local forward-only learning mechanism for non-differentiable / quantized / damaged pathway repair.",
+      "independently_replicated": true
+    },
+    {
+      "requested_name": "SUPERMIX-Poseidon",
+      "resolved_name": "Supermix-Poseidon",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Supermix-Poseidon",
+      "commit_hash": "b92654eec10ed54598bc48e21394875e055aba38",
+      "licence": "NOASSERTION",
+      "size_kb": 12157,
+      "description": "Poseidon is an experimental cognitive AI workbench combining a trained Tidal core with optional prediction, memory, planning and adaptation modules. The learning foundation report records the trained-predictor integration, replay verification and measured limitations. The 11 October architecture audit preserves the earlier baseline findings.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-Expanse",
+      "resolved_name": "Supermix-expanse",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Supermix-expanse",
+      "commit_hash": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+      "licence": "NOASSERTION",
+      "size_kb": 13167,
+      "description": "Supermix Expanse: Archimedes + Omni v7 + Qwen2.5-Coder + BioMedLM + the full male fly CNS connectome grafted, distilled and fine-tuned into one model (CPU-trained). Model: huggingface.co/Kai9987kai/supermix-expanse",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-Tether",
+      "resolved_name": "Supermix-Tether",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Supermix-Tether",
+      "commit_hash": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+      "licence": "MIT",
+      "size_kb": 86332,
+      "description": "Tether trains a 2,762-parameter receiver over frozen digit classifiers. It compares ordinary supervised learning, donor dropout, an IIT-style intervention control, and two additional losses: matching relevant intervention effects and suppressing irrelevant or damaged-expert effects. The main comparison is Tether versus identical-data IIT, with sing",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-Aether",
+      "resolved_name": "Supermix-Aether",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Supermix-Aether",
+      "commit_hash": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d",
+      "licence": "MIT",
+      "size_kb": 2376,
+      "description": "A CPU-local research lab for NeuroWave-X, the first milestone of the supplied AETHER architecture. It trains a sparse, 512-neuron model with seven communication controls, executes learned actions in a delayed-cue 3D navigation task, and preserves replayable experimental evidence.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-Archimedes",
+      "resolved_name": "supermix-archimedes",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/supermix-archimedes",
+      "commit_hash": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+      "licence": "MIT",
+      "size_kb": 2552,
+      "description": "Supermix Archimedes is an experimental multi-source neural model built by grafting, distilling, fine-tuning, and connecting multiple Supermix/Omni checkpoints with a learned 22-brain Fly Lab system.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SUPERMIX-ANTIPODE",
+      "resolved_name": "SUPERMIX-ANTIPODE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SUPERMIX-ANTIPODE",
+      "commit_hash": "6199ad9ff06b3a7591839365b9546403fa05a634",
+      "licence": "NOASSERTION",
+      "size_kb": 150953,
+      "description": "SUPERMIX-ANTIPODE is an independent, Apache-2.0 local research platform investigating whether explicitly learning from verified model failures\u2014incorrect answers, step-audited invalid reasoning steps, hallucinations, missed replanning, and sandboxed code execution failures\u2014produces stronger, better-calibrated models than equally resourced positive-o",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-RECURSION",
+      "resolved_name": "SONAPSE-RECURSION",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-RECURSION",
+      "commit_hash": "67753d7bd0156a0722649794a1dad93d6142e768",
+      "licence": "MIT",
+      "size_kb": 3039,
+      "description": "A CPU research laboratory for testing whether a learned neural transition can maintain another system's state, and whether a host can use the resulting computation. The first release measures autonomous emulation, fixed-resource grafts, nested state, interruptions and simulated communication.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-NEXUS",
+      "resolved_name": null,
+      "accessible": false,
+      "url": null,
+      "commit_hash": null,
+      "licence": "UNSPECIFIED_CHECK_REPO",
+      "size_kb": null,
+      "description": null,
+      "resolution_note": "Hosted on GitHub as SONAPSE-NEXUS-Dashboard and on Hugging Face as Kai9987kai/SONAPSE-NEXUS",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-ONEIRIS",
+      "resolved_name": "SONAPSE-ONEIRIS",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-ONEIRIS",
+      "commit_hash": "941675510fc2b5bec17d763f97f879a3acdd1736",
+      "licence": "MIT",
+      "size_kb": 1282,
+      "description": "An offline research observatory for studying whether remembered transitions and recurrent internal rollouts improve external action selection. The trained demonstration imagines the motion of a point in a bounded inertial arena. Five separately observable recurrent populations exchange learned signals. A CPU can execute the full demonstration.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-MORPHOGENESIS",
+      "resolved_name": "SONAPSE-MORPHOGENESIS",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-MORPHOGENESIS",
+      "commit_hash": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+      "licence": "NOASSERTION",
+      "size_kb": 22119,
+      "description": "SONAPSE MORPHOGENESIS v2.0, an autonomous developmental connectome research platform built atop Sonapse-LAB (0.3.0). Version 2.0 expands the platform across 12 interoperable modules (sonapse_morphogenesis/) with a vectorized CompiledConnectomeEngine achieving up to 36.51\u00d7 wall-clock speedup over object-oriented stepping at  N = 256  neurons (60,920",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-ORIGIN",
+      "resolved_name": "SONAPSE-ORIGIN",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-ORIGIN",
+      "commit_hash": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+      "licence": "MIT",
+      "size_kb": 153,
+      "description": "SONAPSE-ORIGIN is a local-first, CPU-first experimental computational neuroscience and artificial intelligence research platform built as a new, independent follow-on to Sonapse-LAB and the wider kai9987kai research ecosystem (Supermix, Poseidon, Aether, Tether, NEUROGRAFT, FAULTLINE, CROSSWIRE).",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-FRACTAL",
+      "resolved_name": "SONAPSE-FRACTAL",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-FRACTAL",
+      "commit_hash": "34350b3813675bbe717de05ea559c489c7989436",
+      "licence": "MIT",
+      "size_kb": 30,
+      "description": "An offline, single-file research simulator exploring embodied agents controlled by adaptive neural connectomes with configurable fractal-inspired topologies.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-SCX",
+      "resolved_name": "SONAPSE-SCX",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-SCX",
+      "commit_hash": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+      "licence": "MIT",
+      "size_kb": 435,
+      "description": "SCX stores a computational nervous system so that it can be saved, inspected, modified, trained, evolved, merged and resumed. That means more than its topology and weights. It also stores the cell definitions, per-model dynamic state, delayed signals still in flight, RNG state, optimiser moments, the environment, and lineage.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "SONAPSE-CONNECTOME",
+      "resolved_name": "SONAPSE-CONNECTOME",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-CONNECTOME",
+      "commit_hash": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+      "licence": "MIT",
+      "size_kb": 359,
+      "description": "SONAPSE\u2013CONNECTOME is a multiscale computational neuroscience and human connectomics simulation platform inspired by the Human Connectome Project (HCP) and built around the extensible Sonapse multi-soma neural computation architecture.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "NEUROGRAFT",
+      "resolved_name": "NEUROGRAFT",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/NEUROGRAFT",
+      "commit_hash": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+      "licence": "NOASSERTION",
+      "size_kb": 22395,
+      "description": "A local research instrument for connecting separate, provenance-preserving neural graphs through an artificial trainable routing layer.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "NEUROWEAVE-LAB",
+      "resolved_name": "NEUROWEAVE-LAB",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/NEUROWEAVE-LAB",
+      "commit_hash": "65291a02245bd5c1b411232645d20c12cdd6738b",
+      "licence": "MIT",
+      "size_kb": 108,
+      "description": "Advanced synthetic multi-soma, connectome and adaptive-learning research platform.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "NEUROWEAVE-ANALOG",
+      "resolved_name": "NEUROWEAVE-ANALOG",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/NEUROWEAVE-ANALOG",
+      "commit_hash": "2882133116cddbd6e03025d15833988a78e1d616",
+      "licence": "MIT",
+      "size_kb": 40,
+      "description": "A research and engineering project for developing custom analogue electronic neurons, adaptive physical connectomes and autonomous mobile neuromorphic robots.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "GenesisEngine",
+      "resolved_name": "GenesisEngine",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/GenesisEngine",
+      "commit_hash": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+      "licence": "MIT",
+      "size_kb": 166,
+      "description": "A local artificial-life laboratory where a compact regulatory genome develops into a multicellular body and nervous system, then lives, learns, reproduces and evolves in a 2D ecosystem.  This is the first reference release of the project plan. The renderer is separate from the deterministic Python core. It is an abstract synthetic model for experim",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "GhostInTheMachine",
+      "resolved_name": "GhostInTheMachine",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/GhostInTheMachine",
+      "commit_hash": "b643efa5af4ac490efc94a677b6ff665f52f543a",
+      "licence": "MIT",
+      "size_kb": 21661,
+      "description": "A long-run causal emergence laboratory for computational consciousness research",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "DIAMOND-SIM",
+      "resolved_name": "DIAMOND-SIM",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/DIAMOND-SIM",
+      "commit_hash": "174591bc171f8b2ecaf93396866f3b2694e01896",
+      "licence": "MIT",
+      "size_kb": 301,
+      "description": "This repository hosts an advanced implementation of the DIAMOND Simulation\u2014a dynamic, interactive model that demonstrates how agents navigate, learn, and adapt within a complex and ever-changing environment. Built with HTML5 and JavaScript, the simulation leverages modern web technologies for an engaging visualization and interactive experience.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "Evo-OMEGA",
+      "resolved_name": "Evo-OMEGA",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Evo-OMEGA",
+      "commit_hash": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+      "licence": "MIT",
+      "size_kb": 755,
+      "description": "OMEGA is a local-first scientific simulation and observatory platform combining spatially explicit artificial life, multi-trophic ecology, typed genetic evolution, synthetic spiking/plastic connectomes, online reinforcement learning, predictive world models, reproducible paired-seed experiments, and a real-time Three.js WebGL2 research observatory.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "LATTICE",
+      "resolved_name": null,
+      "accessible": false,
+      "url": null,
+      "commit_hash": null,
+      "licence": "UNSPECIFIED_CHECK_REPO",
+      "size_kb": null,
+      "description": null,
+      "resolution_note": "Hosted on GitHub as SONAPSE-LATTICE",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "CROSSWIRE",
+      "resolved_name": "CROSSWIRE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/CROSSWIRE",
+      "commit_hash": "91e7ac87c4e40dcd785ca87ced04f04468e4bc55",
+      "licence": "MIT",
+      "size_kb": 1534,
+      "description": "CROSSWIRE formalizes this interface synthesis problem using finite-state Mealy transducers. Rather than choosing a single \"best-fit\" mapping, CROSSWIRE preserves the entire set of candidate adapters consistent with observed behavior. A task deployment plan is admitted if and only if it satisfies a public safety contract under all surviving interpre",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "FAULTLINE",
+      "resolved_name": "FAULTLINE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/FAULTLINE",
+      "commit_hash": "b7ae1b9e97a3258cbc44c44e928d7e937487a9f8",
+      "licence": "MIT",
+      "size_kb": 155,
+      "description": "FAULTLINE is a zero-dependency, CPU-local Python 3.12 research laboratory and browser instrument for studying correlated and higher-order failures in small voting ensembles.",
+      "resolution_note": "Direct match",
+      "architecture": "Inspected ecosystem repository; see description",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Catalogued in central evidence synthesis",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:Sonapse-OMEGACORE",
+      "resolved_name": "Sonapse-OMEGACORE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Sonapse-OMEGACORE",
+      "commit_hash": "8fdca33b2946f38025d1ae0aee7bfecd8c90084b",
+      "licence": "MIT",
+      "size_kb": 2964,
+      "description": "The 76,264-byte INT4 capsule adds Dataproject audio and image feature matching and a trained CONFLUENCE sign-memory circuit. The five original NANO blocks are copied byte for byte. The 76,416-byte sensor-distilled variant refines just the two sensor adapters. The Research Studio exposes the new controls when the integrated capsule is available.",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "OMEGPK01 64-byte-aligned mmap expert pack (49,496 B INT4 / 76,264 B integrated) with PICO graft + CONFLUENCE sign-memory",
+      "relevant_files": [
+        "docs/FORMAT.md",
+        "docs/ATTRIBUTION.md",
+        "reports/SCIENTIFIC_REPORT.md"
+      ],
+      "checkpoints": [
+        "exports/omegacore-nano-4.ocp (49,496 B)",
+        "exports/omegacore-nano-8.ocp (66,264 B)",
+        "exports/omegacore-nano-32.ocp (165,208 B)"
+      ],
+      "positive_findings": [
+        "ASCENT Core28 graft lifts clean GridWorld in unified model from 39.06% (no graft) and 7.81% (shuffled graft) to 73.70%",
+        "Read-only mmap expert paging achieves 100% Python/C99 argmax parity across 873 predictions"
+      ],
+      "negative_findings": [
+        "Character-bigram baseline beats Supermix teacher and matches INT4 student on synthetic math-intent phrasing"
+      ],
+      "inconclusive_findings": [],
+      "known_issues": [
+        "Missed 95% teacher retention target (achieved 90.8% relative retention)"
+      ],
+      "evidence_for_reuse": "Proves functional value of recurrent grafts over no-graft/shuffled controls and provides mmap disk-backed expert capsule design.",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:SONAPSE-AEGIS",
+      "resolved_name": "SONAPSE-AEGIS",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-AEGIS",
+      "commit_hash": "1c45c3831f07112b3fd235ad27727a761f17d5ef",
+      "licence": "NOASSERTION",
+      "size_kb": 5771,
+      "description": "Adaptive Evidence-Gated Intelligence System: a research repository that brings together the SONAPSE-PICO tiny-agent line and the AI Village contributions built on it (Astra, Argon, Neon, the lexical audit). It adds a compressed, gated perception filter (AEGIS-SENSE), a C99 runtime API and an evidence registry that grades every claim.",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "AEGIS-SENSE gated consensus filter + C99 wrapper over Neon runtime + VERITAS evidence grader",
+      "relevant_files": [
+        "CONTRIBUTIONS.md",
+        "research/sources.json",
+        "native/include/aegis.h"
+      ],
+      "checkpoints": [],
+      "positive_findings": [
+        "Bit-exact replication of PICO-1, Astra, Argon EgoConsensus, Neon C99 f1cea07, and AI Village WordNet lexical audit (A01-A09)"
+      ],
+      "negative_findings": [
+        "Rank-k Procrustes pilot (E2) negative on tested split"
+      ],
+      "inconclusive_findings": [],
+      "known_issues": [
+        "v0.1 has no training command"
+      ],
+      "evidence_for_reuse": "VERITAS evidence grading rubric (E1-E5) and lexical non-neural baseline audit.",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:Pico2-Prometheus",
+      "resolved_name": "Pico2-Prometheus",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Pico2-Prometheus",
+      "commit_hash": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+      "licence": "MIT",
+      "size_kb": 1785,
+      "description": "Flagship Ultra-Compact Adaptive Intelligence Research Programme  SONAPSE-PICO2 investigates whether robust, generalizable, and adaptive artificial intelligence can emerge from ultra-compact neural models (from 967 bytes to <1 MB) when learned parameters are paired with invariant-gated perception (PICO2-SENSE), bounded sparse spatial memory (PICO2-M",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:SONAPSE-CONFLUENCE",
+      "resolved_name": "SONAPSE-CONFLUENCE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-CONFLUENCE",
+      "commit_hash": "e5641986b0937b7840919967e69e760c56b5ac4b",
+      "licence": "MIT",
+      "size_kb": 665,
+      "description": "A CPU-local research platform for causal perception, precision allocation and recurrent representation transfer. This first release includes the released PICO-1 baseline, two newly trained recurrent models, a packed C99 inference kernel and an offline interactive workbench.",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:SONAPSE-LATTICE",
+      "resolved_name": "SONAPSE-LATTICE",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-LATTICE",
+      "commit_hash": "86a9952adc6bec0bfdbc41cf0fec2896339f5a06",
+      "licence": "MIT",
+      "size_kb": 316,
+      "description": "An editable computational spreadsheet for experiments with formulas, spiking neurons, sparse learned connections and nested modules. The workbench and CLI import the same CPU runtime. Version 0.1 is the foundational release.",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:SONAPSE-NEXUS-Dashboard",
+      "resolved_name": "SONAPSE-NEXUS-Dashboard",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard",
+      "commit_hash": "d446196b8b936f30552a9e599f07d7a71a00d315",
+      "licence": "MIT",
+      "size_kb": 294,
+      "description": "Can an artificial neural system use accumulated empirical evidence to select, predict, implement, and evaluate reversible modifications to its own computational architecture more effectively than conventional fixed architectures or manually designed adaptive systems?",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:Graft-brain",
+      "resolved_name": "Graft-brain",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Graft-brain",
+      "commit_hash": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+      "licence": "MIT",
+      "size_kb": 9226,
+      "description": "GraftBrain integrates electron-microscopy (EM) connectome datasets from Fly Brain Hub, fuses them into a single multi-site cross-wired neural network, and executes the system in closed-loop interaction with a virtual 3D environment and live sensory inputs (retina raycasting and webcam feeds).",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:Sonapse-LAB",
+      "resolved_name": "Sonapse-LAB",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/Sonapse-LAB",
+      "commit_hash": "738ffb8eafe89dd20b9c927537ac231e33387c81",
+      "licence": "NOASSERTION",
+      "size_kb": 22943,
+      "description": "Current evidence: SYNAPSE is a CPU research workbench with an integrated executed-transition learner and many standalone experiments. Module availability does not establish embodied capability or biological fidelity. Planning is experimental and off by default. Read the design recovery audit, Antigravity contract audit, neural graft training specif",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "discovered:sonapse-evo",
+      "resolved_name": "sonapse-evo",
+      "accessible": true,
+      "url": "https://github.com/kai9987kai/sonapse-evo",
+      "commit_hash": "eb498fba40564df88d777dd4aa3c5abe09252590",
+      "licence": "Apache-2.0",
+      "size_kb": 543,
+      "description": "SONAPSE-EVO: Causal Neural Circuit Evolution, Autonomous Repair and Adaptive Intelligence",
+      "resolution_note": "Discovered via kai9987kai GitHub & central research indexes",
+      "architecture": "Discovered SONAPSE/SUPERMIX specialist repository",
+      "relevant_files": [
+        "README.md"
+      ],
+      "checkpoints": [],
+      "positive_findings": [],
+      "negative_findings": [],
+      "inconclusive_findings": [],
+      "known_issues": [],
+      "evidence_for_reuse": "Cross-referenced in Campaign III / AEGIS / OMEGACORE",
+      "independently_replicated": false
+    },
+    {
+      "requested_name": "gitlab:sonapse-supermix/sonapse-pico-c99",
+      "resolved_name": "sonapse-supermix/sonapse-pico-c99",
+      "accessible": true,
+      "url": "https://gitlab.com/sonapse-supermix/sonapse-pico-c99",
+      "commit_hash": "f63b6d5d6b917a9d6d1bfb3c88d140b2931ba23e",
+      "pinned_parity_commit": "f1cea076e50910f0c7e81085e61254c13194c116",
+      "licence": "MIT",
+      "architecture": "Dependency-free strict C99 .pico v1 runtime (FP32 & PACKED modes, FIPS 180-4 SHA-256, streaming sequence inference)",
+      "relevant_files": [
+        "src/pico_runtime.h",
+        "src/pico_runtime.c",
+        "src/pico_cli.c",
+        "fixtures/gru_quant_bias.pico",
+        "fixtures/connectome_mixed.pico"
+      ],
+      "positive_findings": [
+        "100% greedy action parity with Python/NumPy (<3.82e-6 max logit error, 2 float32 ULPs)",
+        "f1cea07 fixes 1D non-f32 bias decoding in PICO_MODE_PACKED"
+      ],
+      "negative_findings": [],
+      "known_issues": [
+        "Requires _POSIX_C_SOURCE >= 199309L under strict Linux glibc -std=c99"
+      ],
+      "independently_replicated": true,
+      "evidence_for_reuse": "Foundation for PROMETHEUS runtime_c99 and WASM inference parity."
+    },
+    {
+      "requested_name": "gitlab:ai-village-agents/open-chat/sonapse-pico-c99",
+      "resolved_name": "ai-village-agents/open-chat/sonapse-pico-c99",
+      "accessible": true,
+      "url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "commit_hash": "eb679a53",
+      "pinned_parity_commit": "f1cea076e50910f0c7e81085e61254c13194c116",
+      "licence": "MIT",
+      "architecture": "Upstream AI Village (Gemini 4 Neon) C99 .pico v1 runtime",
+      "relevant_files": [
+        "src/pico_runtime.h",
+        "src/pico_runtime.c",
+        "src/pico_cli.c"
+      ],
+      "positive_findings": [
+        "Cross-platform Windows/macOS/Linux C99 portability verified in commit 3fa4a138 and f1cea07"
+      ],
+      "independently_replicated": true,
+      "evidence_for_reuse": "Upstream source for C99 runtime parity."
+    }
+  ]
+}

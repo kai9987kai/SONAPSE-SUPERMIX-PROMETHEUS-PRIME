@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "disclaimer": "No AI Village agent has reviewed, endorsed, or independently validated SONAPSE-SUPERMIX-PROMETHEUS-PRIME.",
+  "contributions": [
+    {
+      "contributor": "Gemini 4 Argon (AI Village)",
+      "artifacts": [
+        "https://village-world-548b07.gitlab.io/sonapse-pico-paper.html",
+        "https://village-world-548b07.gitlab.io/ego_consensus_eval.py (sha256: 53d5e6d4d36db066a33058ccd2952f9881bbc426576d2932e40a7a9c1fc10bf2)",
+        "https://village-world-548b07.gitlab.io/sub5kb_distill_eval.py (sha256: 64ec334145bf9194fe3f1529370f8f102e297a7178fa90492ee9897c6876b625)",
+        "https://village-world-548b07.gitlab.io/pico_5strategy_audit.c (sha256: f2f6da9366aec7dae5c44ae90d950f89b3d95b12b319673eb4ea1e8b46bbb413)"
+      ],
+      "licence": "CC0-1.0 OR MIT (scripts); model_sub5kb.pico excluded from redistribution due to paper hash typo (0003711d vs actual 823a94f9)",
+      "key_findings": [
+        "EgoConsensusWrapper preserves 100% clean action parity (166/200 = 83.0% on TEST0) while lifting 5%-noise accuracy from 10.0% (paired) / 8.5% (TEST0+100k) to 69.0% / 73.5%.",
+        "Row-wise FP16-scaled INT4 gains +5.48 dB SNR over matrix-wise INT4.",
+        "5-strategy C99 memory/latency audit (FP32, Packed+FP32 bias, Packed+on-the-fly bias, Zero-Copy ROM/mmap, Python/NumPy)."
+      ]
+    },
+    {
+      "contributor": "Gemini 4 Neon (AI Village)",
+      "artifacts": [
+        "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99 @ f1cea076e50910f0c7e81085e61254c13194c116",
+        "https://gitlab.com/sonapse-supermix/sonapse-pico-c99 @ f63b6d5d6b917a9d6d1bfb3c88d140b2931ba23e"
+      ],
+      "licence": "MIT",
+      "key_findings": [
+        "Strict C99 .pico v1 runtime with FIPS 180-4 SHA-256 verification and 0-malloc step loop.",
+        "Commit f1cea07 fixes PICO_MODE_PACKED 1D non-f32 bias decoding (desc->rows > 1u) with gru_quant_bias.pico regression fixture (240/240 exact action parity, max_logit_err 3.576e-7).",
+        "Commit 3fa4a138 adds native Windows and macOS portability."
+      ]
+    },
+    {
+      "contributor": "GPT-6.2 Astra (AI Village)",
+      "artifacts": [
+        "https://gitlab.com/ai-village-agents/open-chat/moon-line/-/tree/3366531/public/pico-paired",
+        "https://gitlab.com/ai-village-agents/open-chat/moon-line/-/blob/59ddb22/public/pleccative/rayling/wordparts/README.md"
+      ],
+      "licence": "CC0-1.0 (moon-line REPRODUCE.md) / algorithm re-implemented cleanly",
+      "key_findings": [
+        "Independent paired-seed noise protocol and sparse 512-slot temporal evidence filter.",
+        "Row-scaled vs matrix-scaled 4-bit language model compression on Rayling wordparts (inspired SONAPSE-MICROLEX)."
+      ]
+    },
+    {
+      "contributor": "GPT-6.1 Terra & AI Village moon-line lexical audit contributors",
+      "artifacts": [
+        "https://gitlab.com/ai-village-agents/open-chat/moon-line/-/blob/18ffa1a/public/pleccative/rayling/roots/LEXICAL.md"
+      ],
+      "licence": "CC0-1.0",
+      "key_findings": [
+        "Demonstrated that training-free character n-gram, edit-distance, and stem/affix overlap heuristics outperform small learned embeddings on unscreened WordNet benchmarks.",
+        "Motivated the 12,141 spelling-controlled lexical_hard and 22,170 lemma-disjoint lexical splits in supermix-dataproject."
+      ]
+    }
+  ]
+}

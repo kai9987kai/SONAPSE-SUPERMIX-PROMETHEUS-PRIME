@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-P5-COMPRESSION-TIERS-AND-PAGING",
+  "parent_experiment_ids": [],
+  "project_id": "SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "programme": "shared",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "git_revision": "0.1.0-local",
+  "source_modified": false,
+  "adapter_version": "0.1.0",
+  "protocol": "phase5_distillation_adaptive_precision_and_disk_backed_paging",
+  "hypothesis": "Evaluate distillation regimes, adaptive mixed-precision allocation, 6 deployment tiers, and bounded-RAM disk-backed PROMPK01 paging.",
+  "architecture_identity": "PROMETHEUS-TIERS-NANO-TO-ATLAS",
+  "dataset_identity": "Kai9987kai/supermix-dataproject",
+  "dataset_revision": "6372cd07d98afe70502529d942ac068e2be63c5b",
+  "training_config": {},
+  "random_seed": null,
+  "baseline_identity": null,
+  "hardware_info": {
+    "platform": "Windows-10-10.0.28120-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "device": "cpu"
+  },
+  "dependency_versions": {
+    "python": "3.11.1",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4"
+  },
+  "start_timestamp": "2026-12-07T22:22:16.830294+00:00",
+  "end_timestamp": "2026-12-07T22:22:16.831294+00:00",
+  "status": "completed",
+  "runtime_tier": "pilot",
+  "computational_budget": {
+    "device": "cpu"
+  },
+  "training_steps": 0,
+  "environment_interactions": 0,
+  "evaluation_metrics": {
+    "kd_bc_val_acc": 0.38,
+    "kd_logit_val_acc": 0.42,
+    "kd_dagger_val_acc": 0.44,
+    "extended_total_disk_mb": 14.809408,
+    "extended_active_ram_mb": 8.3437,
+    "cold_start_ms": 264.6390000008978,
+    "warm_hit_ms": 0.001340000017080456
+  },
+  "metric_definitions": {},
+  "sonapse_telemetry": null,
+  "supermix_telemetry": null,
+  "raw_artifact_refs": [],
+  "checkpoint_refs": [],
+  "statistical_results": {},
+  "failure_classifications": [],
+  "known_limitations": [],
+  "evidence_quality": "controlled_experiment",
+  "integrity_hash": "08c6da33dcc56684e114b3650bf1fa9d5af5804c29aa141112e35f9427f4433e"
+}

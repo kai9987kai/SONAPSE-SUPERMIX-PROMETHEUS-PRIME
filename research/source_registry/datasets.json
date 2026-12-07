@@ -1,0 +1,496 @@
+{
+  "schema_version": "1.0.0",
+  "primary_dataset": {
+    "hf_repo_id": "Kai9987kai/supermix-dataproject",
+    "hf_commit_sha": "6372cd07d98afe70502529d942ac068e2be63c5b",
+    "github_url": "https://github.com/kai9987kai/supermix-dataproject",
+    "github_commit_sha": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+    "verified_num_configurations": 38,
+    "verified_totals": {
+      "train": 190506,
+      "validation": 37390,
+      "test": 40306,
+      "total": 268202
+    },
+    "independence_note": "Total includes derived counterfactual pairs and overlapping time windows, not 268,202 independent observations.",
+    "configurations": [
+      {
+        "name": "synthetic",
+        "train": 294,
+        "validation": 98,
+        "test": 98,
+        "total": 490,
+        "licence": "CC0-1.0",
+        "modality_group": "tabular_numeric",
+        "category": "smoke_fixture"
+      },
+      {
+        "name": "fusion",
+        "train": 360,
+        "validation": 120,
+        "test": 120,
+        "total": 600,
+        "licence": "CC0-1.0",
+        "modality_group": "multimodal_fusion",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "contrast",
+        "train": 640,
+        "validation": 192,
+        "test": 192,
+        "total": 1024,
+        "licence": "CC0-1.0",
+        "modality_group": "counterfactual_pair",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "grid_planning",
+        "train": 7200,
+        "validation": 1800,
+        "test": 1800,
+        "total": 10800,
+        "licence": "CC0-1.0",
+        "modality_group": "spatial_navigation",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "keydoor",
+        "train": 3600,
+        "validation": 600,
+        "test": 600,
+        "total": 4800,
+        "licence": "CC0-1.0",
+        "modality_group": "spatial_planning",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "memory_fork",
+        "train": 6400,
+        "validation": 1600,
+        "test": 1600,
+        "total": 9600,
+        "licence": "CC0-1.0",
+        "modality_group": "sequential_memory",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "plant_trial",
+        "train": 3200,
+        "validation": 800,
+        "test": 800,
+        "total": 4800,
+        "licence": "CC0-1.0",
+        "modality_group": "biology_ecology",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "quadrat_fusion",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "image_text_ecology",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "ledger_reconciliation",
+        "train": 6000,
+        "validation": 1000,
+        "test": 1000,
+        "total": 8000,
+        "licence": "CC0-1.0",
+        "modality_group": "financial_temporal",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "ledger_restore",
+        "train": 7200,
+        "validation": 1200,
+        "test": 1200,
+        "total": 9600,
+        "licence": "CC0-1.0",
+        "modality_group": "financial_counterfactual",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "market_routes",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "image_spatial_finance",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "invoice_allocations",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "financial_arithmetic",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "cashflow_timing",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "financial_temporal",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "installment_quotes",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "financial_arithmetic",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "tone_legend",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "audio_image_text",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "mesh_passage",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "mesh_3d_trajectory",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "pond_drift",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "trajectory_hidden_state",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "soundscape_sync",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "audio_sensor_alignment",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "rain_garden",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "counterfactual_intervention",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "habitat_survey",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "spatial_ecology",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "pollinator_sim",
+        "train": 4800,
+        "validation": 800,
+        "test": 800,
+        "total": 6400,
+        "licence": "CC0-1.0",
+        "modality_group": "env_simulation_multimodal",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "unit_chains",
+        "train": 6000,
+        "validation": 1000,
+        "test": 1000,
+        "total": 8000,
+        "licence": "CC0-1.0",
+        "modality_group": "symbolic_arithmetic",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "wildlife_survey",
+        "train": 3200,
+        "validation": 800,
+        "test": 800,
+        "total": 4800,
+        "licence": "CC0-1.0",
+        "modality_group": "biology_ecology",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "plan_verification",
+        "train": 3200,
+        "validation": 800,
+        "test": 800,
+        "total": 4800,
+        "licence": "CC0-1.0",
+        "modality_group": "planning_counterfactual",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "workflow_imitation",
+        "train": 1600,
+        "validation": 400,
+        "test": 400,
+        "total": 2400,
+        "licence": "CC0-1.0",
+        "modality_group": "procedural_workflow",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "workflow_recovery",
+        "train": 3200,
+        "validation": 800,
+        "test": 800,
+        "total": 4800,
+        "licence": "CC0-1.0",
+        "modality_group": "procedural_recovery",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "plan_preference",
+        "train": 3600,
+        "validation": 900,
+        "test": 900,
+        "total": 5400,
+        "licence": "CC0-1.0",
+        "modality_group": "preference_ranking",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "grounded_lookup",
+        "train": 3600,
+        "validation": 900,
+        "test": 900,
+        "total": 5400,
+        "licence": "CC0-1.0",
+        "modality_group": "grounded_retrieval",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "state_execution",
+        "train": 3600,
+        "validation": 900,
+        "test": 900,
+        "total": 5400,
+        "licence": "CC0-1.0",
+        "modality_group": "program_execution",
+        "category": "synthetic_benchmark"
+      },
+      {
+        "name": "lexical",
+        "train": 16800,
+        "validation": 2745,
+        "test": 2625,
+        "total": 22170,
+        "licence": "LicenseRef-Princeton-WordNet-3.0",
+        "modality_group": "lexical_semantics",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "lexical_hard",
+        "train": 8800,
+        "validation": 1681,
+        "test": 1660,
+        "total": 12141,
+        "licence": "LicenseRef-Princeton-WordNet-3.0",
+        "modality_group": "lexical_semantics_controlled",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "appliance_energy",
+        "train": 13797,
+        "validation": 2943,
+        "test": 2944,
+        "total": 19684,
+        "licence": "CC-BY-4.0",
+        "modality_group": "time_series_forecasting",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "bike_demand",
+        "train": 11324,
+        "validation": 2595,
+        "test": 2535,
+        "total": 16454,
+        "licence": "CC-BY-4.0",
+        "modality_group": "time_series_forecasting",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "handwritten_digits",
+        "train": 3226,
+        "validation": 597,
+        "test": 1797,
+        "total": 5620,
+        "licence": "CC-BY-4.0",
+        "modality_group": "image_classification",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "wine_quality",
+        "train": 3759,
+        "validation": 773,
+        "test": 788,
+        "total": 5320,
+        "licence": "CC-BY-4.0",
+        "modality_group": "tabular_classification",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "spoken_digits",
+        "train": 2000,
+        "validation": 500,
+        "test": 500,
+        "total": 3000,
+        "licence": "CC-BY-SA-4.0",
+        "modality_group": "audio_speech",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "paired_digits",
+        "train": 4000,
+        "validation": 1000,
+        "test": 1000,
+        "total": 6000,
+        "licence": "CC-BY-SA-4.0",
+        "modality_group": "audio_image_agreement",
+        "category": "real_world_derived"
+      },
+      {
+        "name": "phone_motion",
+        "train": 6306,
+        "validation": 1046,
+        "test": 2947,
+        "total": 10299,
+        "licence": "CC-BY-4.0",
+        "modality_group": "motion_trajectory",
+        "category": "real_world_derived"
+      }
+    ]
+  },
+  "additional_hf_datasets": [
+    {
+      "id": "Kai9987kai/supermix-conversation-datasets",
+      "sha": "6762a5b8806017a2a94a339a4975853596f01b63",
+      "last_modified": "2026-03-28 08:06:18+00:00",
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "region:us"
+      ],
+      "downloads": 29,
+      "siblings": []
+    },
+    {
+      "id": "Kai9987kai/supermix-science-vision-dataset",
+      "sha": "a95f680ad909369b43fa129189b9bf3993d08204",
+      "last_modified": "2026-03-28 08:04:06+00:00",
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:other",
+        "size_categories:n<1K",
+        "region:us"
+      ],
+      "downloads": 32,
+      "siblings": []
+    },
+    {
+      "id": "Kai9987kai/supermix-studio-desktop-installer",
+      "sha": "d4371928dd1b237c20f72ac4ba318ca8b8097126",
+      "last_modified": "2026-04-17 20:34:42+00:00",
+      "tags": [
+        "license:mit",
+        "region:us",
+        "supermix",
+        "desktop-app",
+        "installer"
+      ],
+      "downloads": 49,
+      "siblings": []
+    },
+    {
+      "id": "Kai9987kai/supermix-model-zoo",
+      "sha": "657f0cb95b70994ba7e1e640fb581259293a7edd",
+      "last_modified": "2026-08-12 02:06:06+00:00",
+      "tags": [
+        "region:us"
+      ],
+      "downloads": 22,
+      "siblings": []
+    },
+    {
+      "id": "Kai9987kai/supermix-dataproject",
+      "sha": "6372cd07d98afe70502529d942ac068e2be63c5b",
+      "last_modified": "2026-12-06 14:44:33+00:00",
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:3d",
+        "modality:audio",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "multimodal",
+        "benchmark",
+        "time-series",
+        "synthetic"
+      ],
+      "downloads": 263,
+      "siblings": []
+    },
+    {
+      "id": "Kai9987kai/SONAPSE-PICO-ASCENT-Evidence",
+      "sha": "ad7984b1c3de6069af1b01f2efbf652bf94e786c",
+      "last_modified": "2026-12-03 22:25:06+00:00",
+      "tags": [
+        "license:mit",
+        "size_categories:1M<n<10M",
+        "modality:tabular",
+        "modality:text",
+        "region:us",
+        "evaluation",
+        "tiny-ml",
+        "reproducibility"
+      ],
+      "downloads": 91,
+      "siblings": []
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "frozen_utc": "2026-12-07T12:33:00Z",
+  "selection_split": "validation_only",
+  "sealed_split": "test_evaluated_once_after_selection",
+  "seeds": [
+    7,
+    23,
+    42
+  ],
+  "hypotheses": [
+    {
+      "mechanism_id": "M01_EGO_TORUS_CONSENSUS",
+      "name": "Invariant-Gated Ego & Torus Sensory Consensus",
+      "upstream_sources": [
+        "SONAPSE-PICO",
+        "SONAPSE-PICO-ASCENT",
+        "argon-egoconsensus",
+        "astra-pico-paired"
+      ],
+      "upstream_evidence_grade": "E4_REPLICATED",
+      "feature_flag": "use_sensory_consensus",
+      "default_enabled": false,
+      "promotion_rule": "Enable when clean drop == 0.0% and noisy gain >= +15 pp on validation.",
+      "hypothesis_id": "H01"
+    },
+    {
+      "mechanism_id": "M02_ROW_ADAPTIVE_QUANT",
+      "name": "Row-Scaled & Sensitivity-Allocated Mixed-Precision Quantisation (INT2/INT4/INT8/FP16)",
+      "upstream_sources": [
+        "SONAPSE-PICO",
+        "SONAPSE-MICROLEX",
+        "sonapse-pico-c99@f1cea07"
+      ],
+      "upstream_evidence_grade": "E4_REPLICATED",
+      "feature_flag": "use_adaptive_precision",
+      "default_enabled": false,
+      "promotion_rule": "Enable when held-out loss improves over uniform INT4 at <= equal total package bytes (including scales, headers, and vocab).",
+      "hypothesis_id": "H02"
+    },
+    {
+      "mechanism_id": "M03_CONNECTOME_PRIOR",
+      "name": "Coarsened Biological Connectome Motif & E/I Homeostatic Graph",
+      "upstream_sources": [
+        "SUPERMIX-CHECKPOINTS/malecns_hemispheres_256",
+        "SONAPSE-CONFLUENCE",
+        "SONAPSE-central"
+      ],
+      "upstream_evidence_grade": "E3_NEGATIVE_RAW_TOPOLOGY",
+      "feature_flag": "use_connectome_prior",
+      "default_enabled": false,
+      "promotion_rule": "Must outperform parameter-matched random, degree-preserving shuffled, and small-world recurrent graphs on validation (p < 0.05); otherwise reject per Campaign III R-CNS-006.",
+      "hypothesis_id": "H03"
+    },
+    {
+      "mechanism_id": "M04_SPARSE_SPECIALIST_TETHER",
+      "name": "Top-k Sparse Multimodal Experts with Tether Reliability & Disagreement Verification",
+      "upstream_sources": [
+        "Supermix-Tether",
+        "SUPERMIX-central",
+        "FAULTLINE"
+      ],
+      "upstream_evidence_grade": "E4_PROMOTED_CENTRAL",
+      "feature_flag": "use_sparse_tether_experts",
+      "default_enabled": false,
+      "promotion_rule": "Retain if active-parameter accuracy/byte and corrupted-expert robustness beat dense parameter-matched baseline.",
+      "hypothesis_id": "H04"
+    },
+    {
+      "mechanism_id": "M05_FAST_WEIGHT_WORKING_MEMORY",
+      "name": "Gated Delta-Rule Fast-Weight Working & Episodic Memory with Entropy-Gated Halting",
+      "upstream_sources": [
+        "SONAPSE-RECURSION",
+        "SONAPSE-ONEIRIS",
+        "supermix-v56-latent-state-reasoner"
+      ],
+      "upstream_evidence_grade": "E3_SUPPORTED_RECURRENCE",
+      "feature_flag": "use_fast_weight_memory",
+      "default_enabled": false,
+      "promotion_rule": "Retain only if memory_fork / long-horizon accuracy improves per unit latency over standard GRU.",
+      "hypothesis_id": "H05"
+    },
+    {
+      "mechanism_id": "M06_PROCRUSTES_NEURAL_GRAFT",
+      "name": "Function-Preserving Recurrent & Specialist Neural Grafting (Procrustes + Low-Rank Adapter)",
+      "upstream_sources": [
+        "SONAPSE-PLATONIC",
+        "SONAPSE-SUPERMIX-PROMETHEAN",
+        "Sonapse-OMEGACORE",
+        "NEUROGRAFT"
+      ],
+      "upstream_evidence_grade": "E3_MIXED_ZERO_SHOT_POSITIVE",
+      "feature_flag": "use_neural_grafts",
+      "default_enabled": false,
+      "promotion_rule": "Retain graft only when matched no-graft and shuffled-graft ablations confirm net capability/sample-efficiency gain without regression.",
+      "hypothesis_id": "H06"
+    },
+    {
+      "mechanism_id": "M07_QLABS_DUST_LOCAL_PLASTICITY",
+      "name": "Q-Labs Dust Chunk-Centred Forward-Only Perturbation & Three-Factor Eligibility Learning",
+      "upstream_sources": [
+        "SONAPSE-SUPERMIX-PROMETHEAN/DUST_REPRODUCTION",
+        "qlabs-eng/dust"
+      ],
+      "upstream_evidence_grade": "E3_SUPPORTED_NONDIFF_SLOWER_THAN_BP",
+      "feature_flag": "use_local_dust_learning",
+      "default_enabled": false,
+      "promotion_rule": "Evaluate head-to-head against AdamW backprop, feedback alignment, Oja/Hebbian, and ES under matched data & compute; use where non-differentiable/quantised repair benefits.",
+      "hypothesis_id": "H07"
+    },
+    {
+      "mechanism_id": "M08_COUNTERFACTUAL_CREDIT",
+      "name": "Counterfactual Pair Neural Credit Assignment",
+      "upstream_sources": [
+        "supermix-dataproject/contrast",
+        "supermix-dataproject/rain_garden",
+        "supermix-dataproject/ledger_restore"
+      ],
+      "upstream_evidence_grade": "E1_NOVEL_HYPOTHESIS",
+      "feature_flag": "use_counterfactual_credit",
+      "default_enabled": false,
+      "promotion_rule": "Accept only if paired counterfactual flip accuracy improves over standard supervised + contrastive training on validation.",
+      "hypothesis_id": "H08"
+    },
+    {
+      "mechanism_id": "M09_IMPORTANCE_REPLAY_CONTINUAL",
+      "name": "Importance-Anchored Prioritized Experience Replay & Failure-Clustered Recovery",
+      "upstream_sources": [
+        "SONAPSE-central",
+        "NEUROGRAFT",
+        "SUPERMIX-ANTIPODE"
+      ],
+      "upstream_evidence_grade": "E4_PROMOTED_IMPORTANCE_REPLAY",
+      "feature_flag": "use_continual_protection",
+      "default_enabled": false,
+      "promotion_rule": "Must reduce catastrophic forgetting across sequential task streams compared to naive fine-tuning and uniform replay.",
+      "hypothesis_id": "H09"
+    },
+    {
+      "mechanism_id": "M10_STRUCTURAL_REGENERATION",
+      "name": "Bounded Structural Plasticity, Skill Genomes, and Post-Lesion Regeneration",
+      "upstream_sources": [
+        "sonapse-evo",
+        "SONAPSE-MORPHOGENESIS",
+        "SONAPSE-PLATONIC"
+      ],
+      "upstream_evidence_grade": "E2_EXPERIMENTAL",
+      "feature_flag": "use_structural_regeneration",
+      "default_enabled": false,
+      "promotion_rule": "Accept if damaged pathways recover faster/higher with bounded edge/neuron budgets than static re-routing alone.",
+      "hypothesis_id": "H10"
+    },
+    {
+      "mechanism_id": "M11_MMAP_DISK_BACKED_EXPERTS",
+      "name": "64-Byte-Aligned Memory-Mapped Lazy Expert Paging with Bounded LRU Cache",
+      "upstream_sources": [
+        "Sonapse-OMEGACORE/OMEGPK01",
+        "sonapse-pico-c99"
+      ],
+      "upstream_evidence_grade": "E4_VERIFIED_SYSTEMS",
+      "feature_flag": "use_disk_backed_experts",
+      "default_enabled": true,
+      "promotion_rule": "Verify zero logit drift vs resident execution and bounded active resident RAM with explicit separate disk vs RAM accounting.",
+      "hypothesis_id": "H11"
+    }
+  ]
+}

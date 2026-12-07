@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-P1-BASELINE-REPRODUCTION",
+  "parent_experiment_ids": [],
+  "project_id": "SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "programme": "shared",
+  "repository_url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME",
+  "git_revision": "0.1.0-local",
+  "source_modified": false,
+  "adapter_version": "0.1.0",
+  "protocol": "phase1_independent_reproduction_and_c99_parity",
+  "hypothesis": "Reproduce SONAPSE-PICO baseline, EgoConsensusWrapper, row-scaled INT4 SNR advantage, f1cea07 C99 parity, and WordNet spelling heuristics.",
+  "architecture_identity": "SONAPSE-PICO-1_GRUPolicy256_and_Core28_C99",
+  "dataset_identity": "Kai9987kai/supermix-dataproject",
+  "dataset_revision": "6372cd07d98afe70502529d942ac068e2be63c5b",
+  "training_config": {},
+  "random_seed": null,
+  "baseline_identity": null,
+  "hardware_info": {
+    "platform": "Windows-10-10.0.28120-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "device": "cpu"
+  },
+  "dependency_versions": {
+    "python": "3.11.1",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4"
+  },
+  "start_timestamp": "2026-12-07T13:15:02.872969+00:00",
+  "end_timestamp": "2026-12-07T13:15:02.872969+00:00",
+  "status": "completed",
+  "runtime_tier": "pilot",
+  "computational_budget": {
+    "device": "cpu"
+  },
+  "training_steps": 0,
+  "environment_interactions": 0,
+  "evaluation_metrics": {
+    "pico1_clean_test200_acc": 0.83,
+    "pico1_clean_ego_test200_acc": 0.83,
+    "pico1_noisy5_raw_acc": 0.1,
+    "pico1_noisy5_ego_acc": 0.69,
+    "pico1_noisy5_official_ego_acc": 0.735,
+    "core28_row_int4_snr_db": 116.46605321887124,
+    "core28_matrix_int4_snr_db": 15.991342260892996,
+    "c99_packed_action_parity": 1.0,
+    "c99_mmap_action_parity": 1.0
+  },
+  "metric_definitions": {},
+  "sonapse_telemetry": null,
+  "supermix_telemetry": null,
+  "raw_artifact_refs": [],
+  "checkpoint_refs": [],
+  "statistical_results": {},
+  "failure_classifications": [],
+  "known_limitations": [],
+  "evidence_quality": "replicated_finding",
+  "integrity_hash": "8db681b418c5d7ff40d5c12310dd1eb15c34eef8b27b45abf13d6d0bc2785e22"
+}

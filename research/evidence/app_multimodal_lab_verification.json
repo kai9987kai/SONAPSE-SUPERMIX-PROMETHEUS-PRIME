@@ -1,0 +1,62 @@
+{
+  "seven_modality_fusion_probe": {
+    "telemetry_kind": "ACTUAL_TRAINED_MULTIMODAL_ENCODER",
+    "active_modalities": [
+      "text",
+      "image_patch",
+      "audio_speech",
+      "structured_numeric",
+      "temporal_sequence",
+      "graph_mesh",
+      "spatial_obs"
+    ],
+    "shared_latent_dim": 64,
+    "per_modality_l2_norm": {
+      "text": 7.9944,
+      "image_patch": 9.2943,
+      "audio_speech": 8.4744,
+      "structured_numeric": 8.2111,
+      "temporal_sequence": 7.9162,
+      "graph_mesh": 8.0254,
+      "spatial_obs": 8.1245
+    },
+    "pairwise_latent_cosine": {
+      "text_vs_image_patch": -0.0931,
+      "text_vs_audio_speech": -0.0832,
+      "text_vs_structured_numeric": -0.141,
+      "text_vs_temporal_sequence": 0.176,
+      "text_vs_graph_mesh": 0.0926,
+      "text_vs_spatial_obs": -0.1247,
+      "image_patch_vs_audio_speech": 0.0444,
+      "image_patch_vs_structured_numeric": -0.1698,
+      "image_patch_vs_temporal_sequence": -0.1164,
+      "image_patch_vs_graph_mesh": -0.1069,
+      "image_patch_vs_spatial_obs": 0.1235,
+      "audio_speech_vs_structured_numeric": -0.0019,
+      "audio_speech_vs_temporal_sequence": 0.0593,
+      "audio_speech_vs_graph_mesh": 0.261,
+      "audio_speech_vs_spatial_obs": 0.0707,
+      "structured_numeric_vs_temporal_sequence": -0.0564,
+      "structured_numeric_vs_graph_mesh": -0.0532,
+      "structured_numeric_vs_spatial_obs": 0.0805,
+      "temporal_sequence_vs_graph_mesh": 0.152,
+      "temporal_sequence_vs_spatial_obs": 0.1138,
+      "graph_mesh_vs_spatial_obs": -0.1099
+    },
+    "fused_workspace_preview_8d": [
+      -0.317,
+      -0.5127,
+      0.2696,
+      0.2281,
+      -0.2753,
+      0.3975,
+      0.4508,
+      -0.4881
+    ]
+  },
+  "heldout_test_audio_to_image_prototype_retrieval": {
+    "recall_at_1": 0.6,
+    "recall_at_3": 0.8
+  },
+  "paired_digits_multimodal_agreement_test_acc": 0.8166666666666667
+}

@@ -1,0 +1,12 @@
+{
+  "profile": "smoke",
+  "device": "cpu",
+  "max_disk_budget_mb": 60,
+  "max_ram_budget_mb": 512,
+  "seeds": [7],
+  "training_steps": 60,
+  "batch_size": 32,
+  "gridworld_eval_episodes": 32,
+  "latent_dim": 32,
+  "hidden_dim": 32
+}

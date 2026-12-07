@@ -1,0 +1,224 @@
+{
+  "verified_configurations": 38,
+  "verified_grand_total_rows": 268202,
+  "total_dataproject_bytes": 22322417,
+  "unique_shard_checksums": 114,
+  "per_config_rows": {
+    "synthetic": {
+      "train": 294,
+      "validation": 98,
+      "test": 98
+    },
+    "fusion": {
+      "train": 360,
+      "validation": 120,
+      "test": 120
+    },
+    "contrast": {
+      "train": 640,
+      "validation": 192,
+      "test": 192
+    },
+    "grid_planning": {
+      "train": 7200,
+      "validation": 1800,
+      "test": 1800
+    },
+    "keydoor": {
+      "train": 3600,
+      "validation": 600,
+      "test": 600
+    },
+    "memory_fork": {
+      "train": 6400,
+      "validation": 1600,
+      "test": 1600
+    },
+    "plant_trial": {
+      "train": 3200,
+      "validation": 800,
+      "test": 800
+    },
+    "quadrat_fusion": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "ledger_reconciliation": {
+      "train": 6000,
+      "validation": 1000,
+      "test": 1000
+    },
+    "ledger_restore": {
+      "train": 7200,
+      "validation": 1200,
+      "test": 1200
+    },
+    "market_routes": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "invoice_allocations": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "cashflow_timing": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "installment_quotes": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "tone_legend": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "mesh_passage": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "pond_drift": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "soundscape_sync": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "rain_garden": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "habitat_survey": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "pollinator_sim": {
+      "train": 4800,
+      "validation": 800,
+      "test": 800
+    },
+    "unit_chains": {
+      "train": 6000,
+      "validation": 1000,
+      "test": 1000
+    },
+    "wildlife_survey": {
+      "train": 3200,
+      "validation": 800,
+      "test": 800
+    },
+    "plan_verification": {
+      "train": 3200,
+      "validation": 800,
+      "test": 800
+    },
+    "workflow_imitation": {
+      "train": 1600,
+      "validation": 400,
+      "test": 400
+    },
+    "workflow_recovery": {
+      "train": 3200,
+      "validation": 800,
+      "test": 800
+    },
+    "plan_preference": {
+      "train": 3600,
+      "validation": 900,
+      "test": 900
+    },
+    "grounded_lookup": {
+      "train": 3600,
+      "validation": 900,
+      "test": 900
+    },
+    "state_execution": {
+      "train": 3600,
+      "validation": 900,
+      "test": 900
+    },
+    "lexical": {
+      "train": 16800,
+      "validation": 2745,
+      "test": 2625
+    },
+    "lexical_hard": {
+      "train": 8800,
+      "validation": 1681,
+      "test": 1660
+    },
+    "appliance_energy": {
+      "train": 13797,
+      "validation": 2943,
+      "test": 2944
+    },
+    "bike_demand": {
+      "train": 11324,
+      "validation": 2595,
+      "test": 2535
+    },
+    "handwritten_digits": {
+      "train": 3226,
+      "validation": 597,
+      "test": 1797
+    },
+    "wine_quality": {
+      "train": 3759,
+      "validation": 773,
+      "test": 788
+    },
+    "spoken_digits": {
+      "train": 2000,
+      "validation": 500,
+      "test": 500
+    },
+    "paired_digits": {
+      "train": 4000,
+      "validation": 1000,
+      "test": 1000
+    },
+    "phone_motion": {
+      "train": 6306,
+      "validation": 1046,
+      "test": 2947
+    }
+  },
+  "priors": {
+    "malecns_hemispheres_256.npz": {
+      "repo_id": "Kai9987kai/SUPERMIX-CHECKPOINTS",
+      "remote_path": "checkpoints/0ff7f4079ab30329_malecns_hemispheres_256.npz",
+      "bytes": 439401,
+      "sha256": "0ff7f4079ab30329379d4e6297b5646e2927c139b2103827b285a0cce5cc6a3b"
+    },
+    "math_equation_micro_v1.pth": {
+      "repo_id": "Kai9987kai/supermix-math-equation-micro-v1",
+      "remote_path": "math_equation_micro_v1.pth",
+      "bytes": 13865,
+      "sha256": "d87d061ba36eac9a9cc77a1dc322ee6639819bcfa306cae05bd32242486c300a"
+    },
+    "math_equation_micro_v1_meta.json": {
+      "repo_id": "Kai9987kai/supermix-math-equation-micro-v1",
+      "remote_path": "math_equation_micro_v1_meta.json",
+      "bytes": 1070,
+      "sha256": "296792541cd3b14bec3ef8f18297e2ba8ec23518a1f6da66986bf582c1af1b78"
+    },
+    "promethean_live_nodepert.npz": {
+      "repo_id": "Kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+      "remote_path": "promethean_live_nodepert_20261202-230524.npz",
+      "bytes": 4141,
+      "sha256": "cb6a940556c006eaa3f39b66c61543f238c83255aadc153979416691d2cb0571"
+    }
+  }
+}

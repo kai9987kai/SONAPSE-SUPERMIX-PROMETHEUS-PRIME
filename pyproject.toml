@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonapse-supermix-prometheus-prime"
+version = "0.1.0"
+description = "Unified Adaptive Intelligence, Connectome Engineering, Multimodal Learning and Extreme Neural Compression"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Kai Piper", email = "kai9987kai@users.noreply.github.com" },
+]
+keywords = [
+    "neuromorphic",
+    "connectome",
+    "mixture-of-experts",
+    "model-compression",
+    "continual-learning",
+    "multimodal",
+    "sonapse",
+    "supermix",
+    "prometheus-prime",
+]
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "scikit-learn>=1.3.0",
+    "networkx>=3.0",
+    "huggingface-hub>=0.20.0",
+    "safetensors>=0.4.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+apps = [
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.scripts]
+prometheus-eval = "prometheus.evaluation.cli:main"
+prometheus-world = "applications.world.app:main"
+prometheus-chat = "applications.chat.app:main"
+prometheus-lab = "applications.multimodal_lab.app:main"
+prometheus-studio = "applications.connectome_studio.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prometheus*", "environments*", "applications*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

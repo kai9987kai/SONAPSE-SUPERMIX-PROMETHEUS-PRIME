@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "deployment_tiers": [
+    {
+      "tier": "PROMETHEUS-NANO",
+      "min_bytes": 5120,
+      "max_bytes": 32768,
+      "format": ".pico v1 / PIC2 v2",
+      "intended_capabilities": "Narrow specialist policy or controller (row-scaled INT4 / experimental INT2)"
+    },
+    {
+      "tier": "PROMETHEUS-MICRO",
+      "min_bytes": 32768,
+      "max_bytes": 131072,
+      "format": ".pico v1 adaptive INT4/INT8/FP16",
+      "intended_capabilities": "Compact environment agent with calibration-selected mixed precision"
+    },
+    {
+      "tier": "PROMETHEUS-EDGE",
+      "min_bytes": 131072,
+      "max_bytes": 1048576,
+      "format": "PROMPK01 INT8",
+      "intended_capabilities": "Richer recurrent multi-task agent with memory"
+    },
+    {
+      "tier": "PROMETHEUS-CORE",
+      "min_bytes": 1048576,
+      "max_bytes": 5242880,
+      "format": "PROMPK01 INT8",
+      "intended_capabilities": "Small shared multimodal intelligence core"
+    },
+    {
+      "tier": "PROMETHEUS-EXTENDED",
+      "min_bytes": 5242880,
+      "max_bytes": 52428800,
+      "format": "PROMPK01 FP16 mmap disk-backed",
+      "intended_capabilities": "Broader trained multimodal specialists with bounded LRU resident RAM"
+    },
+    {
+      "tier": "PROMETHEUS-ATLAS",
+      "min_bytes": null,
+      "max_bytes": null,
+      "format": "Modular multi-capsule + PyTorch teacher bundle",
+      "intended_capabilities": "Modular teacher, transplantable skill genomes, and extended intelligence system"
+    }
+  ]
+}

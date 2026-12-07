@@ -1,0 +1,282 @@
+{
+  "evaluated_utc": "2026-12-07T22:12:01Z",
+  "decisions": [
+    {
+      "mechanism_id": "M03_CONNECTOME_PRIOR",
+      "central_prior": "demoted_in_campaign_iii_rcns006",
+      "baseline_mean": 0.49238095238095236,
+      "candidate_mean": 0.49523809523809526,
+      "mean_delta": 0.0028571428571428728,
+      "ci95_low": -0.008800186739867436,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "EXPERIMENTAL_ONLY",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "positive_but_subthreshold_or_noisy_delta=+0.0029 (ci_low=-0.0088)"
+      ],
+      "notes": "Biological MaleCNS-48 coarsened graph vs degree-preserving shuffle & conventional GRU."
+    },
+    {
+      "mechanism_id": "M04_SPARSE_SPECIALIST_TETHER",
+      "central_prior": "promoted_in_campaign_iii_rank1",
+      "baseline_mean": 0.5908465608465608,
+      "candidate_mean": 0.5762433862433863,
+      "mean_delta": -0.014603174603174618,
+      "ci95_low": -0.019436256759270427,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0146"
+      ],
+      "notes": "Top-2 sparse specialists with Tether reliability gating."
+    },
+    {
+      "mechanism_id": "M06_PROCRUSTES_NEURAL_GRAFT",
+      "central_prior": "supported_zero_shot_and_recurrent",
+      "baseline_mean": 0.2916666666666667,
+      "candidate_mean": 0.5677083333333334,
+      "mean_delta": 0.2760416666666667,
+      "ci95_low": 0.255625,
+      "seed_wins": "3/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "ACCEPTED",
+      "enabled_in_flagship_default": true,
+      "reasons": [
+        "mean_delta=+0.2760 meets threshold 0.015 (3/3 seeds)"
+      ],
+      "notes": "ASCENT Core28 recurrent graft vs matched no-graft & shuffled-graft controls under low-data adaptation."
+    },
+    {
+      "mechanism_id": "M05_FAST_WEIGHT_WORKING_MEMORY",
+      "central_prior": "supported_conditional",
+      "baseline_mean": 0.64,
+      "candidate_mean": 0.5038095238095238,
+      "mean_delta": -0.13619047619047617,
+      "ci95_low": -0.34448070106379514,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 2.18,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.1362"
+      ],
+      "notes": "Gated Delta fast-weight working memory on memory_fork."
+    },
+    {
+      "mechanism_id": "M07_QLABS_DUST_LOCAL_PLASTICITY",
+      "central_prior": "supported_nondiff_only",
+      "baseline_mean": 0.9148148148148149,
+      "candidate_mean": 0.9074074074074074,
+      "mean_delta": -0.007407407407407418,
+      "ci95_low": -0.026281481481481545,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0074"
+      ],
+      "notes": "Q-Labs Dust crushes parameter-space ES across ReLU/Step/Quant4, but trails AdamW backprop on differentiable layers (kept for non-diff/quantised repair only)."
+    },
+    {
+      "mechanism_id": "M08_COUNTERFACTUAL_CREDIT",
+      "central_prior": "novel_hypothesis",
+      "baseline_mean": 0.19333333333333333,
+      "candidate_mean": 0.21111111111111114,
+      "mean_delta": 0.01777777777777779,
+      "ci95_low": -0.02093524679541901,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "EXPERIMENTAL_ONLY",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "positive_but_subthreshold_or_noisy_delta=+0.0178 (ci_low=-0.0209)"
+      ],
+      "notes": "Counterfactual pair credit assignment on ledger_restore minimal-change pairs."
+    },
+    {
+      "mechanism_id": "M09_IMPORTANCE_REPLAY_CONTINUAL",
+      "central_prior": "promoted_in_campaign_iii_rank2_and_6",
+      "baseline_mean": 0.4615873015873016,
+      "candidate_mean": 0.5714285714285715,
+      "mean_delta": 0.1098412698412698,
+      "ci95_low": 0.06028044633784678,
+      "seed_wins": "3/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "ACCEPTED",
+      "enabled_in_flagship_default": true,
+      "reasons": [
+        "mean_delta=+0.1098 meets threshold 0.02 (3/3 seeds)"
+      ],
+      "notes": "Importance-anchored prioritized experience replay across 4 sequential tasks."
+    },
+    {
+      "mechanism_id": "M10_STRUCTURAL_REGENERATION",
+      "central_prior": "experimental",
+      "baseline_mean": 0.5047619047619047,
+      "candidate_mean": 0.4885714285714286,
+      "mean_delta": -0.016190476190476182,
+      "ci95_low": -0.01992380952380949,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0162"
+      ],
+      "notes": "Bounded synaptic regrowth + repair after 45% pathway lesion."
+    },
+    {
+      "mechanism_id": "M01_EGO_TORUS_CONSENSUS",
+      "central_prior": "promoted",
+      "baseline_mean": 0.10066666666666667,
+      "candidate_mean": 0.7119999999999999,
+      "mean_delta": 0.6113333333333334,
+      "ci95_low": 0.573372473958914,
+      "seed_wins": "3/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "ACCEPTED",
+      "enabled_in_flagship_default": true,
+      "reasons": [
+        "mean_delta=+0.6113 meets threshold 0.05 (3/3 seeds)"
+      ],
+      "notes": "Zero-weight invariant-gated EgoConsensusWrapper (0.0% clean drop, +59 to +65 pp under 5% i.i.d. noise; disable when sensor lag >= 1 step)."
+    }
+  ],
+  "accepted_for_default_flagship": [
+    "M01_EGO_TORUS_CONSENSUS",
+    "M06_PROCRUSTES_NEURAL_GRAFT",
+    "M09_IMPORTANCE_REPLAY_CONTINUAL"
+  ],
+  "rejected_or_experimental": [
+    {
+      "mechanism_id": "M03_CONNECTOME_PRIOR",
+      "central_prior": "demoted_in_campaign_iii_rcns006",
+      "baseline_mean": 0.49238095238095236,
+      "candidate_mean": 0.49523809523809526,
+      "mean_delta": 0.0028571428571428728,
+      "ci95_low": -0.008800186739867436,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "EXPERIMENTAL_ONLY",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "positive_but_subthreshold_or_noisy_delta=+0.0029 (ci_low=-0.0088)"
+      ],
+      "notes": "Biological MaleCNS-48 coarsened graph vs degree-preserving shuffle & conventional GRU."
+    },
+    {
+      "mechanism_id": "M04_SPARSE_SPECIALIST_TETHER",
+      "central_prior": "promoted_in_campaign_iii_rank1",
+      "baseline_mean": 0.5908465608465608,
+      "candidate_mean": 0.5762433862433863,
+      "mean_delta": -0.014603174603174618,
+      "ci95_low": -0.019436256759270427,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0146"
+      ],
+      "notes": "Top-2 sparse specialists with Tether reliability gating."
+    },
+    {
+      "mechanism_id": "M05_FAST_WEIGHT_WORKING_MEMORY",
+      "central_prior": "supported_conditional",
+      "baseline_mean": 0.64,
+      "candidate_mean": 0.5038095238095238,
+      "mean_delta": -0.13619047619047617,
+      "ci95_low": -0.34448070106379514,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 2.18,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.1362"
+      ],
+      "notes": "Gated Delta fast-weight working memory on memory_fork."
+    },
+    {
+      "mechanism_id": "M07_QLABS_DUST_LOCAL_PLASTICITY",
+      "central_prior": "supported_nondiff_only",
+      "baseline_mean": 0.9148148148148149,
+      "candidate_mean": 0.9074074074074074,
+      "mean_delta": -0.007407407407407418,
+      "ci95_low": -0.026281481481481545,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0074"
+      ],
+      "notes": "Q-Labs Dust crushes parameter-space ES across ReLU/Step/Quant4, but trails AdamW backprop on differentiable layers (kept for non-diff/quantised repair only)."
+    },
+    {
+      "mechanism_id": "M08_COUNTERFACTUAL_CREDIT",
+      "central_prior": "novel_hypothesis",
+      "baseline_mean": 0.19333333333333333,
+      "candidate_mean": 0.21111111111111114,
+      "mean_delta": 0.01777777777777779,
+      "ci95_low": -0.02093524679541901,
+      "seed_wins": "2/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "EXPERIMENTAL_ONLY",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "positive_but_subthreshold_or_noisy_delta=+0.0178 (ci_low=-0.0209)"
+      ],
+      "notes": "Counterfactual pair credit assignment on ledger_restore minimal-change pairs."
+    },
+    {
+      "mechanism_id": "M10_STRUCTURAL_REGENERATION",
+      "central_prior": "experimental",
+      "baseline_mean": 0.5047619047619047,
+      "candidate_mean": 0.4885714285714286,
+      "mean_delta": -0.016190476190476182,
+      "ci95_low": -0.01992380952380949,
+      "seed_wins": "0/3",
+      "max_capability_regression": 0.0,
+      "latency_ratio": 1.0,
+      "byte_ratio": 1.0,
+      "verdict": "REJECTED",
+      "enabled_in_flagship_default": false,
+      "reasons": [
+        "non_positive_validation_delta=-0.0162"
+      ],
+      "notes": "Bounded synaptic regrowth + repair after 45% pathway lesion."
+    }
+  ]
+}

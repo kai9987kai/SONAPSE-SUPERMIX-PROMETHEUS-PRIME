@@ -1,0 +1,822 @@
+{
+  "elapsed_seconds": 653.26,
+  "peak_training_traced_ram_mb": 1.18,
+  "core_inference_latency_ms": 2.1632,
+  "core_parameters": {
+    "total_parameters": 273106,
+    "active_parameters_per_step": 273106
+  },
+  "core_checkpoint": {
+    "path": "checkpoints/prometheus_core_baseline.pt",
+    "bytes": 1145691,
+    "sha256": "7f201ea6e20aa61a05586e44a6cb78a1859d663677ba0d99dcdb0e62a97785f4",
+    "restore_max_logit_diff": 0.0
+  },
+  "prompk_capsule": {
+    "path": "exports/prometheus_core_baseline.prompk",
+    "total_disk_bytes": 1099392,
+    "file_sha256": "d12002e1c1d213a881eb0bed3e531d5442609a2ccf44b5b111fe96877b58c027",
+    "num_blocks": 10,
+    "block_region_start": 16768
+  },
+  "trained_navigation_agent": {
+    "path": "exports/prometheus_micro_h40.pico",
+    "bytes": 7476,
+    "sha256": "5d4e6340fa3f7c4999296aa1e9a36ba8aeaa210042b21114b70a0d8a65a1b0e8",
+    "parameters": 11804,
+    "val_clean_128": 0.6796875,
+    "test_clean_128": 0.6484375,
+    "test_noisy5_ego_128": 0.5234375
+  },
+  "dataproject_split_audit": {
+    "memory_fork": {
+      "config_name": "memory_fork",
+      "licence": "CC0-1.0",
+      "modality": "sequential_memory",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 6400,
+        "validation": 1600,
+        "test": 1600
+      },
+      "unique_input_counts": {
+        "train": 6400,
+        "validation": 1600,
+        "test": 1600
+      },
+      "independent_group_counts": {
+        "train": 3200,
+        "validation": 800,
+        "test": 800
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "keydoor": {
+      "config_name": "keydoor",
+      "licence": "CC0-1.0",
+      "modality": "spatial_planning",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 3600,
+        "validation": 600,
+        "test": 600
+      },
+      "unique_input_counts": {
+        "train": 3600,
+        "validation": 600,
+        "test": 600
+      },
+      "independent_group_counts": {
+        "train": 900,
+        "validation": 150,
+        "test": 150
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "grid_planning": {
+      "config_name": "grid_planning",
+      "licence": "CC0-1.0",
+      "modality": "spatial",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 7200,
+        "validation": 1800,
+        "test": 1800
+      },
+      "unique_input_counts": {
+        "train": 7200,
+        "validation": 1800,
+        "test": 1800
+      },
+      "independent_group_counts": {
+        "train": 1200,
+        "validation": 300,
+        "test": 300
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "handwritten_digits": {
+      "config_name": "handwritten_digits",
+      "licence": "CC-BY-4.0",
+      "modality": "image",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 3226,
+        "validation": 597,
+        "test": 1797
+      },
+      "unique_input_counts": {
+        "train": 3226,
+        "validation": 597,
+        "test": 1797
+      },
+      "independent_group_counts": {
+        "train": 3226,
+        "validation": 597,
+        "test": 1797
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "spoken_digits": {
+      "config_name": "spoken_digits",
+      "licence": "CC-BY-SA-4.0",
+      "modality": "audio",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 2000,
+        "validation": 500,
+        "test": 500
+      },
+      "unique_input_counts": {
+        "train": 2000,
+        "validation": 500,
+        "test": 500
+      },
+      "independent_group_counts": {
+        "train": 4,
+        "validation": 1,
+        "test": 1
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "paired_digits": {
+      "config_name": "paired_digits",
+      "licence": "CC-BY-SA-4.0",
+      "modality": "audio_image",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 4000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "unique_input_counts": {
+        "train": 4000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "independent_group_counts": {
+        "train": 200,
+        "validation": 50,
+        "test": 50
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "phone_motion": {
+      "config_name": "phone_motion",
+      "licence": "CC-BY-4.0",
+      "modality": "motion_trajectory",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 6306,
+        "validation": 1046,
+        "test": 2947
+      },
+      "unique_input_counts": {
+        "train": 6264,
+        "validation": 1037,
+        "test": 2939
+      },
+      "independent_group_counts": {
+        "train": 18,
+        "validation": 3,
+        "test": 9
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "mesh_passage": {
+      "config_name": "mesh_passage",
+      "licence": "CC0-1.0",
+      "modality": "mesh_3d",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 4800,
+        "validation": 800,
+        "test": 800
+      },
+      "unique_input_counts": {
+        "train": 4800,
+        "validation": 800,
+        "test": 800
+      },
+      "independent_group_counts": {
+        "train": 1200,
+        "validation": 200,
+        "test": 200
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "unit_chains": {
+      "config_name": "unit_chains",
+      "licence": "CC0-1.0",
+      "modality": "symbolic_arithmetic",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 6000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "unique_input_counts": {
+        "train": 6000,
+        "validation": 1000,
+        "test": 1000
+      },
+      "independent_group_counts": {
+        "train": 1500,
+        "validation": 250,
+        "test": 250
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "contrast": {
+      "config_name": "contrast",
+      "licence": "CC0-1.0",
+      "modality": "counterfactual",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 640,
+        "validation": 192,
+        "test": 192
+      },
+      "unique_input_counts": {
+        "train": 313,
+        "validation": 122,
+        "test": 123
+      },
+      "independent_group_counts": {
+        "train": 80,
+        "validation": 24,
+        "test": 24
+      },
+      "train_test_exact_input_overlap": 44,
+      "val_test_exact_input_overlap": 28,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "rain_garden": {
+      "config_name": "rain_garden",
+      "licence": "CC0-1.0",
+      "modality": "counterfactual_sim",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 4800,
+        "validation": 800,
+        "test": 800
+      },
+      "unique_input_counts": {
+        "train": 4800,
+        "validation": 800,
+        "test": 800
+      },
+      "independent_group_counts": {
+        "train": 1200,
+        "validation": 200,
+        "test": 200
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "ledger_restore": {
+      "config_name": "ledger_restore",
+      "licence": "CC0-1.0",
+      "modality": "financial_counterfactual",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 7200,
+        "validation": 1200,
+        "test": 1200
+      },
+      "unique_input_counts": {
+        "train": 7200,
+        "validation": 1200,
+        "test": 1200
+      },
+      "independent_group_counts": {
+        "train": 900,
+        "validation": 150,
+        "test": 150
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "plan_verification": {
+      "config_name": "plan_verification",
+      "licence": "CC0-1.0",
+      "modality": "planning_counterfactual",
+      "dataset_tier": "synthetic_benchmark",
+      "raw_counts": {
+        "train": 3200,
+        "validation": 800,
+        "test": 800
+      },
+      "unique_input_counts": {
+        "train": 3200,
+        "validation": 800,
+        "test": 800
+      },
+      "independent_group_counts": {
+        "train": 1600,
+        "validation": 400,
+        "test": 400
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "lexical": {
+      "config_name": "lexical",
+      "licence": "LicenseRef-Princeton-WordNet-3.0",
+      "modality": "lexical_semantics",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 16800,
+        "validation": 2745,
+        "test": 2625
+      },
+      "unique_input_counts": {
+        "train": 16800,
+        "validation": 2745,
+        "test": 2625
+      },
+      "independent_group_counts": {
+        "train": 12929,
+        "validation": 2597,
+        "test": 2480
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    },
+    "lexical_hard": {
+      "config_name": "lexical_hard",
+      "licence": "LicenseRef-Princeton-WordNet-3.0",
+      "modality": "lexical_semantics_controlled",
+      "dataset_tier": "real_world_derived",
+      "raw_counts": {
+        "train": 8800,
+        "validation": 1681,
+        "test": 1660
+      },
+      "unique_input_counts": {
+        "train": 8800,
+        "validation": 1681,
+        "test": 1660
+      },
+      "independent_group_counts": {
+        "train": 7725,
+        "validation": 1588,
+        "test": 1551
+      },
+      "train_test_exact_input_overlap": 0,
+      "val_test_exact_input_overlap": 0,
+      "train_test_group_overlap": 0,
+      "licence_verified": true
+    }
+  },
+  "conventional_baselines": {
+    "random_guess": {
+      "memory_fork_test_acc": 0.505,
+      "digits_test_acc": 0.096
+    },
+    "nearest_neighbour_3nn": {
+      "memory_fork_test_acc": 0.52,
+      "digits_test_acc": 0.974
+    },
+    "linear_ridge": {
+      "memory_fork_test_acc": 0.55,
+      "digits_test_acc": 0.9
+    },
+    "echo_state_reservoir": {
+      "memory_fork_test_acc": 0.485,
+      "digits_test_acc": 0.932
+    },
+    "mlp": {
+      "parameters": 14018,
+      "memory_fork_val_acc": 0.52,
+      "memory_fork_test_acc": 0.535
+    },
+    "gru": {
+      "parameters": 8738,
+      "memory_fork_val_acc": 0.94,
+      "memory_fork_test_acc": 0.7325
+    },
+    "lstm": {
+      "parameters": 11618,
+      "memory_fork_val_acc": 0.53,
+      "memory_fork_test_acc": 0.505
+    },
+    "transformer": {
+      "parameters": 39698,
+      "memory_fork_val_acc": 0.6025,
+      "memory_fork_test_acc": 0.57
+    }
+  },
+  "curriculum_comparison": {
+    "uniform": {
+      "runs": [
+        {
+          "curriculum_mode": "uniform",
+          "seed": 7,
+          "visit_counts": {
+            "memory_fork": 54,
+            "keydoor": 64,
+            "unit_chains": 43,
+            "handwritten_digits": 49,
+            "spoken_digits": 60,
+            "paired_digits": 57,
+            "phone_motion": 65,
+            "mesh_passage": 58
+          },
+          "final_train_loss_ema": 0.7462785368164381,
+          "validation": {
+            "memory_fork": 0.5074999928474426,
+            "keydoor": 0.23999999463558197,
+            "unit_chains": 0.7875000238418579,
+            "handwritten_digits": 0.9380000233650208,
+            "spoken_digits": 0.3199999928474426,
+            "paired_digits": 0.6959999799728394,
+            "phone_motion": 0.6100000143051147,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.5375000238418579,
+            "keydoor": 0.25,
+            "unit_chains": 0.6725000143051147,
+            "handwritten_digits": 0.9039999842643738,
+            "spoken_digits": 0.8299999833106995,
+            "paired_digits": 0.843999981880188,
+            "phone_motion": 0.6549999713897705,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5758125018328428,
+          "test_mean": 0.6813124939799309
+        },
+        {
+          "curriculum_mode": "uniform",
+          "seed": 23,
+          "visit_counts": {
+            "memory_fork": 46,
+            "keydoor": 53,
+            "unit_chains": 52,
+            "handwritten_digits": 57,
+            "spoken_digits": 60,
+            "paired_digits": 72,
+            "phone_motion": 60,
+            "mesh_passage": 50
+          },
+          "final_train_loss_ema": 0.7366570040583611,
+          "validation": {
+            "memory_fork": 0.5,
+            "keydoor": 0.2524999976158142,
+            "unit_chains": 0.7825000286102295,
+            "handwritten_digits": 0.949999988079071,
+            "spoken_digits": 0.3100000023841858,
+            "paired_digits": 0.656000018119812,
+            "phone_motion": 0.7574999928474426,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.4625000059604645,
+            "keydoor": 0.23999999463558197,
+            "unit_chains": 0.675000011920929,
+            "handwritten_digits": 0.9300000071525574,
+            "spoken_digits": 0.8259999752044678,
+            "paired_digits": 0.8519999980926514,
+            "phone_motion": 0.6274999976158142,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5895000025629997,
+          "test_mean": 0.6713124979287386
+        },
+        {
+          "curriculum_mode": "uniform",
+          "seed": 42,
+          "visit_counts": {
+            "memory_fork": 62,
+            "keydoor": 59,
+            "unit_chains": 50,
+            "handwritten_digits": 52,
+            "spoken_digits": 50,
+            "paired_digits": 59,
+            "phone_motion": 67,
+            "mesh_passage": 51
+          },
+          "final_train_loss_ema": 0.8039384543895721,
+          "validation": {
+            "memory_fork": 0.5199999809265137,
+            "keydoor": 0.25999999046325684,
+            "unit_chains": 0.7900000214576721,
+            "handwritten_digits": 0.9120000004768372,
+            "spoken_digits": 0.3100000023841858,
+            "paired_digits": 0.7300000190734863,
+            "phone_motion": 0.75,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.5299999713897705,
+            "keydoor": 0.23999999463558197,
+            "unit_chains": 0.6700000166893005,
+            "handwritten_digits": 0.906000018119812,
+            "spoken_digits": 0.828000009059906,
+            "paired_digits": 0.8399999737739563,
+            "phone_motion": 0.6875,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5974375009536743,
+          "test_mean": 0.6823749970644712
+        }
+      ],
+      "val_mean": 0.5875833351165056,
+      "val_std": 0.008931791806773837,
+      "test_mean": 0.6783333296577135,
+      "test_std": 0.004983391537637849
+    },
+    "fixed_schedule": {
+      "runs": [
+        {
+          "curriculum_mode": "fixed_schedule",
+          "seed": 7,
+          "visit_counts": {
+            "memory_fork": 56,
+            "keydoor": 57,
+            "unit_chains": 57,
+            "handwritten_digits": 56,
+            "spoken_digits": 56,
+            "paired_digits": 56,
+            "phone_motion": 56,
+            "mesh_passage": 56
+          },
+          "final_train_loss_ema": 0.7678867359956105,
+          "validation": {
+            "memory_fork": 0.4975000023841858,
+            "keydoor": 0.23250000178813934,
+            "unit_chains": 0.7875000238418579,
+            "handwritten_digits": 0.9340000152587891,
+            "spoken_digits": 0.35600000619888306,
+            "paired_digits": 0.6520000100135803,
+            "phone_motion": 0.6675000190734863,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.4675000011920929,
+            "keydoor": 0.2524999976158142,
+            "unit_chains": 0.6725000143051147,
+            "handwritten_digits": 0.9279999732971191,
+            "spoken_digits": 0.8519999980926514,
+            "paired_digits": 0.8659999966621399,
+            "phone_motion": 0.5824999809265137,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5793125089257956,
+          "test_mean": 0.6723124943673611
+        },
+        {
+          "curriculum_mode": "fixed_schedule",
+          "seed": 23,
+          "visit_counts": {
+            "memory_fork": 56,
+            "keydoor": 57,
+            "unit_chains": 57,
+            "handwritten_digits": 56,
+            "spoken_digits": 56,
+            "paired_digits": 56,
+            "phone_motion": 56,
+            "mesh_passage": 56
+          },
+          "final_train_loss_ema": 0.773179138203462,
+          "validation": {
+            "memory_fork": 0.4749999940395355,
+            "keydoor": 0.2549999952316284,
+            "unit_chains": 0.7724999785423279,
+            "handwritten_digits": 0.9539999961853027,
+            "spoken_digits": 0.34599998593330383,
+            "paired_digits": 0.7020000219345093,
+            "phone_motion": 0.7099999785423279,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.48249998688697815,
+            "keydoor": 0.20499999821186066,
+            "unit_chains": 0.675000011920929,
+            "handwritten_digits": 0.9319999814033508,
+            "spoken_digits": 0.7799999713897705,
+            "paired_digits": 0.8659999966621399,
+            "phone_motion": 0.5874999761581421,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5902499929070473,
+          "test_mean": 0.6606874894350767
+        },
+        {
+          "curriculum_mode": "fixed_schedule",
+          "seed": 42,
+          "visit_counts": {
+            "memory_fork": 56,
+            "keydoor": 57,
+            "unit_chains": 57,
+            "handwritten_digits": 56,
+            "spoken_digits": 56,
+            "paired_digits": 56,
+            "phone_motion": 56,
+            "mesh_passage": 56
+          },
+          "final_train_loss_ema": 0.764494734009107,
+          "validation": {
+            "memory_fork": 0.49000000953674316,
+            "keydoor": 0.2549999952316284,
+            "unit_chains": 0.7875000238418579,
+            "handwritten_digits": 0.921999990940094,
+            "spoken_digits": 0.3799999952316284,
+            "paired_digits": 0.7139999866485596,
+            "phone_motion": 0.699999988079071,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.47749999165534973,
+            "keydoor": 0.20000000298023224,
+            "unit_chains": 0.6725000143051147,
+            "handwritten_digits": 0.921999990940094,
+            "spoken_digits": 0.8399999737739563,
+            "paired_digits": 0.8479999899864197,
+            "phone_motion": 0.7124999761581421,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5944999977946281,
+          "test_mean": 0.6787499915808439
+        }
+      ],
+      "val_mean": 0.588020833209157,
+      "val_std": 0.00639749009400052,
+      "test_mean": 0.6705833251277605,
+      "test_std": 0.007474669028830941
+    },
+    "adaptive": {
+      "runs": [
+        {
+          "curriculum_mode": "adaptive",
+          "seed": 7,
+          "visit_counts": {
+            "memory_fork": 40,
+            "keydoor": 84,
+            "unit_chains": 46,
+            "handwritten_digits": 49,
+            "spoken_digits": 72,
+            "paired_digits": 45,
+            "phone_motion": 58,
+            "mesh_passage": 56
+          },
+          "final_train_loss_ema": 0.7810483599702517,
+          "validation": {
+            "memory_fork": 0.5350000262260437,
+            "keydoor": 0.23000000417232513,
+            "unit_chains": 0.7900000214576721,
+            "handwritten_digits": 0.9440000057220459,
+            "spoken_digits": 0.33399999141693115,
+            "paired_digits": 0.6639999747276306,
+            "phone_motion": 0.737500011920929,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.5299999713897705,
+            "keydoor": 0.24500000476837158,
+            "unit_chains": 0.6700000166893005,
+            "handwritten_digits": 0.9179999828338623,
+            "spoken_digits": 0.8560000061988831,
+            "paired_digits": 0.8640000224113464,
+            "phone_motion": 0.7225000262260437,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5927500035613775,
+          "test_mean": 0.6953750029206276
+        },
+        {
+          "curriculum_mode": "adaptive",
+          "seed": 23,
+          "visit_counts": {
+            "memory_fork": 34,
+            "keydoor": 78,
+            "unit_chains": 45,
+            "handwritten_digits": 53,
+            "spoken_digits": 76,
+            "paired_digits": 59,
+            "phone_motion": 53,
+            "mesh_passage": 52
+          },
+          "final_train_loss_ema": 0.8555092265208563,
+          "validation": {
+            "memory_fork": 0.4925000071525574,
+            "keydoor": 0.25,
+            "unit_chains": 0.7799999713897705,
+            "handwritten_digits": 0.9419999718666077,
+            "spoken_digits": 0.3319999873638153,
+            "paired_digits": 0.6420000195503235,
+            "phone_motion": 0.7549999952316284,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.4625000059604645,
+            "keydoor": 0.2199999988079071,
+            "unit_chains": 0.6650000214576721,
+            "handwritten_digits": 0.9319999814033508,
+            "spoken_digits": 0.8259999752044678,
+            "paired_digits": 0.8360000252723694,
+            "phone_motion": 0.6449999809265137,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5876249931752682,
+          "test_mean": 0.6679999977350235
+        },
+        {
+          "curriculum_mode": "adaptive",
+          "seed": 42,
+          "visit_counts": {
+            "memory_fork": 35,
+            "keydoor": 95,
+            "unit_chains": 44,
+            "handwritten_digits": 48,
+            "spoken_digits": 68,
+            "paired_digits": 43,
+            "phone_motion": 64,
+            "mesh_passage": 53
+          },
+          "final_train_loss_ema": 0.8489265317718188,
+          "validation": {
+            "memory_fork": 0.5074999928474426,
+            "keydoor": 0.22499999403953552,
+            "unit_chains": 0.7875000238418579,
+            "handwritten_digits": 0.9380000233650208,
+            "spoken_digits": 0.2840000092983246,
+            "paired_digits": 0.6779999732971191,
+            "phone_motion": 0.7699999809265137,
+            "mesh_passage": 0.5074999928474426
+          },
+          "test": {
+            "memory_fork": 0.5375000238418579,
+            "keydoor": 0.20000000298023224,
+            "unit_chains": 0.6725000143051147,
+            "handwritten_digits": 0.9240000247955322,
+            "spoken_digits": 0.8199999928474426,
+            "paired_digits": 0.8460000157356262,
+            "phone_motion": 0.6700000166893005,
+            "mesh_passage": 0.7574999928474426
+          },
+          "validation_mean": 0.5871874988079071,
+          "test_mean": 0.6784375105053186
+        }
+      ],
+      "val_mean": 0.589187498514851,
+      "val_std": 0.0025253952806460135,
+      "test_mean": 0.68060417038699,
+      "test_std": 0.01128032323739279
+    }
+  },
+  "multimodal_vs_unimodal_paired_digits": {
+    "full_audio_plus_image_test_acc": 0.84,
+    "image_only_test_acc": 0.518,
+    "audio_only_test_acc": 0.512,
+    "multimodal_gain_over_best_unimodal_pp": 32.2
+  },
+  "platonic_representation_alignment": {
+    "audio_image_linear_cka": 0.5345,
+    "audio_image_rsa_spearman": 0.7223,
+    "prototype_cross_modal_retrieval": {
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0
+    },
+    "zeroshot_frozen_readout_unaligned_acc": 0.166,
+    "zeroshot_frozen_readout_procrustes_acc": 0.682,
+    "zeroshot_transfer_gain_pp": 51.6
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "project_licence": "Apache-2.0",
+  "rules": [
+    {
+      "source_family": "SONAPSE-PICO, SONAPSE-PICO-ASCENT, sonapse-pico-c99, SONAPSE-MICROLEX, SONAPSE-PLATONIC, Supermix-Tether",
+      "licence": "MIT",
+      "compatible_with_apache2": true,
+      "obligation": "Preserve MIT copyright and permission notices in vendored/adapted C99 and fixture files."
+    },
+    {
+      "source_family": "AI Village Argon scripts (ego_consensus_eval.py, sub5kb_distill_eval.py, pico_5strategy_audit.c) & moon-line lexical/rayling protocols",
+      "licence": "CC0-1.0 OR MIT",
+      "compatible_with_apache2": true,
+      "obligation": "Attribute contributors accurately in reports/AI_VILLAGE_CONTRIBUTIONS.md; do NOT redistribute model_sub5kb.pico binary due to upstream hash mismatch in licence header."
+    },
+    {
+      "source_family": "supermix-dataproject (29 synthetic/planning configs)",
+      "licence": "CC0-1.0",
+      "compatible_with_apache2": true,
+      "obligation": "Record provenance and split boundaries."
+    },
+    {
+      "source_family": "supermix-dataproject (lexical, lexical_hard)",
+      "licence": "LicenseRef-Princeton-WordNet-3.0",
+      "compatible_with_apache2": true,
+      "obligation": "Include Princeton WordNet 3.0 copyright/permission notice; stream from HF cache rather than relicensing raw WordNet data as Apache-2.0."
+    },
+    {
+      "source_family": "supermix-dataproject (appliance_energy, bike_demand, handwritten_digits, wine_quality, phone_motion)",
+      "licence": "CC-BY-4.0",
+      "compatible_with_apache2": true,
+      "obligation": "Retain UCI dataset citations and CC-BY-4.0 attribution."
+    },
+    {
+      "source_family": "supermix-dataproject (spoken_digits, paired_digits)",
+      "licence": "CC-BY-SA-4.0",
+      "compatible_with_apache2": true,
+      "obligation": "Do not redistribute raw FSDD-derived rows inside Apache-2.0 code files; stream at train/eval time and document per-artifact attribution."
+    },
+    {
+      "source_family": "Two-Soma-Neuron-Lab, Combined-Agents, Hybrid-Super-Brain-Simulation, Num-Network",
+      "licence": "GPL-3.0",
+      "compatible_with_apache2": false,
+      "obligation": "EXCLUDED from code import to preserve clean Apache-2.0 licensing (and Two-Soma dual-soma neurons were empirically negative across 20 seeds in Campaign III anyway)."
+    },
+    {
+      "source_family": "Q Labs Dust (github.com/qlabs-eng/dust)",
+      "licence": "MIT (algorithm re-implemented cleanly from mathematical specification)",
+      "compatible_with_apache2": true,
+      "obligation": "Cite Q Labs Dust (2026) without redistributing Q Labs assets."
+    }
+  ]
+}

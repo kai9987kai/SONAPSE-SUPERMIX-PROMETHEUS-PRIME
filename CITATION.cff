@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "SONAPSE-SUPERMIX-PROMETHEUS-PRIME: Unified Adaptive Intelligence, Connectome Engineering, Multimodal Learning and Extreme Neural Compression"
+message: "If you use this software, models, connectome priors, or experimental results, please cite it using the metadata below and review reports/AI_VILLAGE_CONTRIBUTIONS.md for upstream attributions."
+type: software
+authors:
+  - given-names: Kai
+    family-names: Piper
+    alias: kai9987kai
+repository-code: "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-07"
+keywords:
+  - adaptive-connectome
+  - neural-compression
+  - mixture-of-experts
+  - multimodal-learning
+  - continual-learning
+  - structural-plasticity
+  - sonapse
+  - supermix
